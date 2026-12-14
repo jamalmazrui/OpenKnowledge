@@ -4,7 +4,7 @@ subtitle: "A Directory of 45 Collections of English Knowledge That Anyone May Do
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research and public records in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.3.0"
+version: "v1.3.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -565,7 +565,7 @@ These well-known sources are free to read, and many people ask about them, but t
 - [NPR][n-npr]: Its stories may be copied for personal, noncommercial use; any other reuse needs NPR's permission.
 - [OpenStax][n-openstax]: Rice University's textbooks are moving to CC BY-NC-SA for new and updated editions. Earlier editions under CC BY are kept in LibreTexts and listed in the Open Textbook Library.
 - [PBS LearningMedia][n-pbs-learningmedia]: Free for teachers and students, but its licenses are for noncommercial, educational use, and many items may not be changed.
-- [Stanford Encyclopedia of Philosophy][n-stanford-encyclopedia-of-philosophy]: Free to read and download for yourself, but all rights are reserved, and sharing is limited to small groups and noncommercial use. For open philosophy, the Introduction to Philosophy series of textbooks from the Rebus Community is under CC BY, and is found through the Open Textbook Library and the Pressbooks Directory.
+- [Stanford Encyclopedia of Philosophy][n-stanford-encyclopedia-of-philosophy]: Free to read and download for yourself, but all rights are reserved, and sharing is limited to small groups and noncommercial use. For open philosophy, the Introduction to Philosophy series of textbooks from the Rebus Community is under CC BY, and is found through the Open Textbook Library and the Pressbooks Directory. For formal logic, the [Open Logic Project][x-open-logic] offers each chapter, course textbooks and a complete PDF, under [CC BY 4.0 unless otherwise noted][x-open-logic-license].
 
 ## Reusing What You Find {#reusing}
 
@@ -778,6 +778,8 @@ Keep any other notices that come with what you reuse, and for government materia
 [x-congress]: https://www.congress.gov/
 [x-crs-help]: https://ask.loc.gov/law/faq/438559
 [x-kiwix]: https://get.kiwix.org/en/solutions/catalog/
+[x-open-logic]: https://openlogicproject.org/download/
+[x-open-logic-license]: https://openlogicproject.org/olp-license/
 [x-pmc-license]: https://pmc.ncbi.nlm.nih.gov/tools/articles-by-license/
 [x-toolkit]: https://opentextbc.ca/accessibilitytoolkit/
 [x-wikidata-dumps]: https://www.wikidata.org/wiki/Wikidata:Database_download
