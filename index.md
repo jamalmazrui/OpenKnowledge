@@ -4,7 +4,7 @@ subtitle: "A Directory of 62 Collections of English Knowledge That Anyone May Do
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research and public records in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.10.0"
+version: "v1.10.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,7 +16,7 @@ keywords:
   - Creative Commons
 ---
 
-Version 1.10.0, December 2026
+Version 1.10.1, December 2026
 
 ## Introduction {#introduction}
 
@@ -162,7 +162,7 @@ Real collision data from the Large Hadron Collider's experiments, with guides, w
 
 **Download:** Open a record and download its files, such as CSV data, notebooks and documentation; the education guides start at the simplest level.
 
-**Reuse:** No conditions. The open data are released under CC0, and the software under open source licenses; neither CERN nor the experiments endorse what you make with them.
+**Reuse:** No conditions for datasets and metadata, which CERN releases under CC0. Other content, such as a notebook, lesson or software package, is under the license its own page gives, often the GNU General Public License for software, so check that page before you share it.
 
 ### [Digital.gov][s-digital-gov] {#ok-digital-gov}
 
@@ -532,7 +532,7 @@ The records of the United States government held by the National Archives: laws,
 
 **Download:** Open a record and download its digital copies, as images, PDFs, audio or video; the whole catalog is also offered as open data.
 
-**Reuse:** Choose the open items. Government records are in the public domain and may be used freely, and most digital images in the catalog need no permission; some donated materials may be under copyright, so check a record's notes.
+**Reuse:** Choose the open items. Government records are in the public domain and may be used freely. In a catalog record, look for Use Restriction Status and start with Unrestricted; for Undetermined, Restricted - Possibly or Restricted - Partly, read the record's notes before you publish. Being able to view a scan does not by itself give permission to reuse it.
 
 ### [National Gallery of Art Open Access][s-national-gallery] {#ok-national-gallery}
 
@@ -1001,7 +1001,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-bhl]: https://about.biodiversitylibrary.org/?p=1807
 [t-carpentries]: https://carpentries.org/license/
 [t-cdc-stacks]: https://stacks.cdc.gov/Content%20and%20Copyright
-[t-cern-open-data]: https://opendata.cern.ch/record/416
+[t-cern-open-data]: https://opendata.cern.ch/docs/terms-of-use
 [t-chronicling-america]: https://www.loc.gov/collections/chronicling-america/about-this-collection/rights-and-access/
 [t-commons-library]: https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/
 [t-data-gov-in]: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf

@@ -4,7 +4,7 @@ subtitle: "A Directory of 62 Collections of English Knowledge That Anyone May Do
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research and public records in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.10.0"
+version: "v1.10.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,7 +16,7 @@ keywords:
   - Creative Commons
 ---
 
-Version 1.10.0, December 2026
+Version 1.10.1, December 2026
 
 ## Introduction {#introduction}
 
@@ -96,7 +96,7 @@ A digital library of scanned books and documents from libraries around the world
 
 Volunteers read public domain books aloud: novels, history, science, poetry and plays. Some books have more than one reading, so you can choose a reader you like.
 
-[Source page][t-librivox]{: aria-label="Source page for LibriVox"}
+[Source page][t-librivox]
 
 **Download:** Download each chapter as an MP3 file, or the whole book at once.
 
@@ -106,7 +106,7 @@ Volunteers read public domain books aloud: novels, history, science, poetry and 
 
 The oldest digital library, with tens of thousands of classic books typed in by volunteers. Its bookshelves group them by subject, from science and travel to history and literature.
 
-[Source page][t-project-gutenberg]{: aria-label="Source page for Project Gutenberg"}
+[Source page][t-project-gutenberg]
 
 **Download:** Choose EPUB, Kindle, plain text or a web page for each book.
 
@@ -118,7 +118,7 @@ The oldest digital library, with tens of thousands of classic books typed in by 
 
 Classic books from the public domain, carefully proofread and formatted, with clean headings, a table of contents and notes. A good choice when you want an old book to read smoothly with a screen reader.
 
-[Source page][t-standard-ebooks]{: aria-label="Source page for Standard Ebooks"}
+[Source page][t-standard-ebooks]
 
 **Download:** Download each book free as an EPUB, a Kindle file, or one of several other formats.
 
@@ -130,7 +130,7 @@ Classic books from the public domain, carefully proofread and formatted, with cl
 
 A library of source texts typed and checked by volunteers: books, speeches, laws, letters and historical documents. It is where Wikipedia's editors keep the original words they write about.
 
-[Source page][t-wikisource]{: aria-label="Source page for Wikisource"}
+[Source page][t-wikisource]
 
 **Download:** Each work can be downloaded as an EPUB or a PDF from its page.
 
@@ -146,7 +146,7 @@ Lessons that teach programming, the web, accessibility and working with data, wr
 
 Hands-on lessons that teach researchers the command line, Git, Python, R, SQL and spreadsheets. Library Carpentry applies the same skills to catalogs and records.
 
-[Source page][t-carpentries]{: aria-label="Source page for The Carpentries"}
+[Source page][t-carpentries]
 
 **Download:** Each lesson is a web site you can save page by page, with its practice files to download.
 
@@ -158,17 +158,17 @@ Hands-on lessons that teach researchers the command line, Git, Python, R, SQL an
 
 Real collision data from the Large Hadron Collider's experiments, with guides, worked exercises and notebooks that teach particle physics and data analysis, from first steps for students to research-grade data.
 
-[Source page][t-cern-open-data]{: aria-label="Source page for CERN Open Data Portal"}
+[Source page][t-cern-open-data]
 
 **Download:** Open a record and download its files, such as CSV data, notebooks and documentation; the education guides start at the simplest level.
 
-**Reuse:** No conditions. The open data are released under CC0, and the software under open source licenses; neither CERN nor the experiments endorse what you make with them.
+**Reuse:** No conditions for datasets and metadata, which CERN releases under CC0. Other content, such as a notebook, lesson or software package, is under the license its own page gives, often the GNU General Public License for software, so check that page before you share it.
 
 ### [Digital.gov][s-digital-gov] {#ok-digital-gov}
 
 The General Services Administration's guides, articles and recorded talks on building government websites people can use: accessibility, plain language, user research, search and analytics. Its guides walk through a task from start to finish.
 
-[Source page][t-digital-gov]{: aria-label="Source page for Digital.gov"}
+[Source page][t-digital-gov]
 
 **Download:** Save a guide or article as a web page; talks are offered as videos with captions and transcripts.
 
@@ -178,7 +178,7 @@ The General Services Administration's guides, articles and recorded talks on bui
 
 Mozilla's guides and references for building web pages: HTML, CSS, JavaScript and accessibility. Its tutorials start from the beginning, and its references explain every element and property.
 
-[Source page][t-mdn]{: aria-label="Source page for MDN Web Docs"}
+[Source page][t-mdn]
 
 **Download:** Save any page as a web page. The whole text is also kept in a public repository on GitHub.
 
@@ -188,7 +188,7 @@ Mozilla's guides and references for building web pages: HTML, CSS, JavaScript an
 
 Microsoft's documentation for Windows, Office, Microsoft 365, Azure, .NET, Visual Studio and its other products, including its guides to accessibility features and to building accessible apps. Articles explain both how to use a product and how to program for it.
 
-[Source page][t-microsoft-learn]{: aria-label="Source page for Microsoft Learn Documentation"}
+[Source page][t-microsoft-learn]
 
 **Download:** Save an article as a web page, or download its Markdown source from the GitHub repository that its Edit link opens.
 
@@ -200,7 +200,7 @@ Microsoft's documentation for Windows, Office, Microsoft 365, Azure, .NET, Visua
 
 Step-by-step tutorials that teach people in the humanities to work with digital tools: analyzing text, mapping places and gathering data from the web. Many lessons need no programming at all.
 
-[Source page][t-programming-historian]{: aria-label="Source page for Programming Historian"}
+[Source page][t-programming-historian]
 
 **Download:** Save a lesson as a web page and follow its links for the sample files.
 
@@ -222,7 +222,7 @@ Articles, definitions, facts and figures to look things up in.
 
 Articles and charts on how the world is changing: health, poverty, energy, education and population. Each article explains what the numbers show and where they came from.
 
-[Source page][t-our-world-in-data]{: aria-label="Source page for Our World in Data"}
+[Source page][t-our-world-in-data]
 
 **Download:** Save an article as a web page. Each chart offers its data as a CSV file.
 
@@ -232,7 +232,7 @@ Articles and charts on how the world is changing: health, poverty, energy, educa
 
 Facts about people, places, books, events and much more, stored as data that a program can read. It is the fact store behind Wikipedia's information boxes.
 
-[Source page][t-wikidata]{: aria-label="Source page for Wikidata"}
+[Source page][t-wikidata]
 
 **Download:** Run a question in its [query service][x-wikidata-query] and download the answer as a CSV file, or take everything from its [database downloads][x-wikidata-dumps].
 
@@ -242,7 +242,7 @@ Facts about people, places, books, events and much more, stored as data that a p
 
 The free encyclopedia that anyone can edit, and the largest ever written in English. Its articles link to their sources, so it is also a good place to start research.
 
-[Source page][t-wikipedia]{: aria-label="Source page for Wikipedia"}
+[Source page][t-wikipedia]
 
 **Download:** Save an article as a web page or a PDF. To read it all offline, download English Wikipedia from the [Kiwix catalog][x-kiwix] and open it in a Kiwix reader; the whole encyclopedia is also available as a database dump.
 
@@ -254,7 +254,7 @@ The free encyclopedia that anyone can edit, and the largest ever written in Engl
 
 A travel guide written by volunteers: how to get to and around cities and regions, what to see and do, and local customs. Its English edition also has phrasebooks and articles on topics such as rail travel.
 
-[Source page][t-wikivoyage]{: aria-label="Source page for Wikivoyage"}
+[Source page][t-wikivoyage]
 
 **Download:** Save a destination guide as a web page to read offline, and check details that change, such as prices and hours, before a trip.
 
@@ -264,7 +264,7 @@ A travel guide written by volunteers: how to get to and around cities and region
 
 A dictionary of words in many languages, all explained in English, with meanings, pronunciations, word histories and translations. It is written by volunteers, like Wikipedia.
 
-[Source page][t-wiktionary]{: aria-label="Source page for Wiktionary"}
+[Source page][t-wiktionary]
 
 **Download:** Save an entry as a web page; the whole dictionary is available as a database dump.
 
@@ -280,7 +280,7 @@ Reports, statistics and records from the governments of the United States, the U
 
 Australia's national statistics: the census, population, jobs, prices, health, housing and the economy, with articles that explain what the numbers mean. Each release comes with its data tables and notes on how the figures were gathered.
 
-[Source page][t-abs]{: aria-label="Source page for Australian Bureau of Statistics"}
+[Source page][t-abs]
 
 **Download:** Open a release and save its web page, or download its data tables as spreadsheets; annual reports and papers come as PDFs.
 
@@ -290,7 +290,7 @@ Australia's national statistics: the census, population, jobs, prices, health, h
 
 The digital archive of the Centers for Disease Control and Prevention: its reports, guidelines, fact sheets, the Morbidity and Mortality Weekly Report, and decades of public health research, searchable word by word.
 
-[Source page][t-cdc-stacks]{: aria-label="Source page for CDC Stacks"}
+[Source page][t-cdc-stacks]
 
 **Download:** Open a document and download its PDF or other file from the record.
 
@@ -308,7 +308,7 @@ Reports written for members of Congress that explain laws, policies and current 
 
 Reports, studies, statistics and guides from the institutions, agencies and bodies of the European Union, kept by its Publications Office. Most are published in English as well as the EU's other languages.
 
-[Source page][t-eu-publications]{: aria-label="Source page for EU Publications"}
+[Source page][t-eu-publications]
 
 **Download:** Open a publication, choose English, and download it free as a PDF or another electronic format.
 
@@ -318,7 +318,7 @@ Reports, studies, statistics and guides from the institutions, agencies and bodi
 
 Studies, statistics and reports from United Kingdom government departments, searchable by topic, department and date. A research report often comes with its data tables and an account of how the data were gathered.
 
-[Source page][t-govuk]{: aria-label="Source page for GOV.UK Research and Statistics"}
+[Source page][t-govuk]
 
 **Download:** Open a publication and download its documents, as a web page, PDF, CSV or spreadsheet.
 
@@ -330,7 +330,7 @@ Studies, statistics and reports from United Kingdom government departments, sear
 
 Reports by Congress's auditors on how federal programs work, where the money goes, and what agencies could do better. Each report's one-page Highlights give the main findings first.
 
-[Source page][t-gao]{: aria-label="Source page for Government Accountability Office Reports"}
+[Source page][t-gao]
 
 **Download:** Open a report and download its full PDF; the Highlights page is a shorter start.
 
@@ -340,7 +340,7 @@ Reports by Congress's auditors on how federal programs work, where the money goe
 
 The official home of federal publications from all three branches of government: laws, the Congressional Record, the Federal Register, budgets and court opinions. You can read the law itself, not a summary of it.
 
-[Source page][t-govinfo]{: aria-label="Source page for GovInfo"}
+[Source page][t-govinfo]
 
 **Download:** Download a document as a PDF or text file, or a smaller part of it, such as one section of a law.
 
@@ -350,7 +350,7 @@ The official home of federal publications from all three branches of government:
 
 The edited record of what members of the United Kingdom Parliament said in debates in the Commons and the Lords, going back more than 200 years. To follow a bill, read the House of Commons Library's briefing on it beside the speeches for and against it.
 
-[Source page][t-hansard]{: aria-label="Source page for Hansard"}
+[Source page][t-hansard]
 
 **Download:** Choose the Commons or the Lords and a sitting date; save one debate as a web page, or download the whole day's sitting as a PDF.
 
@@ -360,7 +360,7 @@ The edited record of what members of the United Kingdom Parliament said in debat
 
 Briefings written for members of the United Kingdom Parliament that explain bills, policies and public issues without taking sides. Compare briefings on one topic over the years to follow how a policy changed.
 
-[Source page][t-commons-library]{: aria-label="Source page for House of Commons Library Research Briefings"}
+[Source page][t-commons-library]
 
 **Download:** Open a briefing and download its PDF; the web summary links the laws and data behind it.
 
@@ -370,7 +370,7 @@ Briefings written for members of the United Kingdom Parliament that explain bill
 
 Thousands of reports and books by the National Park Service on the parks and their history, nature and people: park handbooks, administrative histories, historic resource studies and science reports, some more than a century old. Many park websites also offer their park brochure as an audio-described recording, with a transcript.
 
-[Source page][t-nps]{: aria-label="Source page for National Park Service Publications"}
+[Source page][t-nps]
 
 **Download:** Open a publication from the park history pages or the NPS DataStore library and download it, usually as a PDF or web pages.
 
@@ -380,7 +380,7 @@ Thousands of reports and books by the National Park Service on the parks and the
 
 Reports, guides and handbooks from the National Institute of Standards and Technology, on measurement, cybersecurity, building safety, artificial intelligence and more. Its Special Publications, such as the 800 series on cybersecurity, are standards much of the world follows.
 
-[Source page][t-nist]{: aria-label="Source page for NIST Technical Series Publications"}
+[Source page][t-nist]
 
 **Download:** Find a publication in the NIST Research Library's catalog and download its PDF by its DOI.
 
@@ -390,7 +390,7 @@ Reports, guides and handbooks from the National Institute of Standards and Techn
 
 Data published by the ministries, departments and agencies of the Government of India, in English: agriculture, education, health, transport, census counts and more, each data set with a description of what it holds.
 
-[Source page][t-data-gov-in]{: aria-label="Source page for Open Government Data Platform India"}
+[Source page][t-data-gov-in]
 
 **Download:** Find a data set by sector or ministry and download it, usually as a CSV, spreadsheet or JSON file.
 
@@ -400,7 +400,7 @@ Data published by the ministries, departments and agencies of the Government of 
 
 Canada's national statistics, in English and French: the census, population, jobs, prices, health and the economy, with analytical articles, reference guides and the data behind them.
 
-[Source page][t-statcan]{: aria-label="Source page for Statistics Canada"}
+[Source page][t-statcan]
 
 **Download:** Open an article or table and save its web page, or download the table as a CSV file; publications come as web pages or PDFs.
 
@@ -410,7 +410,7 @@ Canada's national statistics, in English and French: the census, population, job
 
 New Zealand's national statistics, Tatauranga Aotearoa: the census, population, Māori and Pacific peoples, jobs, prices and the economy, with articles that explain each release.
 
-[Source page][t-stats-nz]{: aria-label="Source page for Stats NZ"}
+[Source page][t-stats-nz]
 
 **Download:** Open a release and save its web page, or download its data as CSV files or spreadsheets.
 
@@ -420,7 +420,7 @@ New Zealand's national statistics, Tatauranga Aotearoa: the census, population, 
 
 Reports, books and research from UNESCO, the United Nations' agency for education, science and culture, in English and other languages. It holds major reports such as the Global Education Monitoring Report, and guidance such as UNESCO's Recommendation on Open Educational Resources.
 
-[Source page][t-unesco]{: aria-label="Source page for UNESCO Open Access Repository"}
+[Source page][t-unesco]
 
 **Download:** Search UNESDOC, open a document and download its PDF.
 
@@ -430,7 +430,7 @@ Reports, books and research from UNESCO, the United Nations' agency for educatio
 
 Reports by the U.S. Geological Survey's scientists on earthquakes, water, minerals, land and wildlife, over more than a century. Search by a place name to learn the science of an area you know.
 
-[Source page][t-usgs]{: aria-label="Source page for USGS Publications Warehouse"}
+[Source page][t-usgs]
 
 **Download:** Download each report as a PDF, with any maps that go with it.
 
@@ -442,7 +442,7 @@ Reports by the U.S. Geological Survey's scientists on earthquakes, water, minera
 
 The World Bank's books, reports, working papers and data on development: poverty, education, health, energy, trade and the economies of every region. Its flagship reports, such as Global Economic Prospects, are here in full.
 
-[Source page][t-world-bank]{: aria-label="Source page for World Bank Open Knowledge Repository"}
+[Source page][t-world-bank]
 
 **Download:** Open an item and download its PDF; the World Bank's data is offered separately on its open data site.
 
@@ -456,7 +456,7 @@ Artworks, objects, photographs, maps, newspapers and old texts, with images or f
 
 Images and records of artworks from one of the largest art museums in the United States, among them famous paintings by Seurat, Van Gogh and Hopper. Each record says who made the work, when, and from what.
 
-[Source page][t-art-institute-chicago]{: aria-label="Source page for Art Institute of Chicago Open Access"}
+[Source page][t-art-institute-chicago]
 
 **Download:** Search the collection for public domain works and download the image from an artwork's page; the records are also offered through an API.
 
@@ -468,7 +468,7 @@ Images and records of artworks from one of the largest art museums in the United
 
 The world's largest open access library of writing about life on Earth: centuries of natural history books, field guides, journals and expedition reports, from hundreds of libraries, museums and botanical gardens.
 
-[Source page][t-bhl]{: aria-label="Source page for Biodiversity Heritage Library"}
+[Source page][t-bhl]
 
 **Download:** Open a book or volume and download it as a PDF, or its text, or a page's image.
 
@@ -478,7 +478,7 @@ The world's largest open access library of writing about life on Earth: centurie
 
 Historic American newspapers, page by page and searchable word by word, from every state, Washington, D.C., Puerto Rico and the Virgin Islands, from 1736 to 1963. The Library of Congress and the National Endowment for the Humanities built it with state libraries and universities, and its librarians have written research guides on hundreds of topics the papers covered.
 
-[Source page][t-chronicling-america]{: aria-label="Source page for Chronicling America"}
+[Source page][t-chronicling-america]
 
 **Download:** Open a page and download its text, PDF or image; the whole collection's text is also offered in bulk.
 
@@ -498,7 +498,7 @@ Records and images of artworks from many cultures and periods, with English desc
 
 One search across the digital collections of hundreds of American libraries, archives and museums, among them state libraries and city libraries such as the Seattle Public Library. It is the easiest way to reach a state's or a city's own digitized history.
 
-[Source page][t-dpla]{: aria-label="Source page for Digital Public Library of America"}
+[Source page][t-dpla]
 
 **Download:** Find an item, then follow it to the library that holds it to view or download it there.
 
@@ -508,7 +508,7 @@ One search across the digital collections of hundreds of American libraries, arc
 
 The U.S. Fish and Wildlife Service's collection of photos, documents, audio and video about wildlife, refuges, fisheries and the work of conservation, including historic publications and oral histories.
 
-[Source page][t-fws-library]{: aria-label="Source page for Fish and Wildlife Service Library"}
+[Source page][t-fws-library]
 
 **Download:** Search the library and download an item from its page, usually as an image, PDF, audio or video file.
 
@@ -528,17 +528,17 @@ Images and records of public domain artworks from one of the world's great museu
 
 The records of the United States government held by the National Archives: laws, treaties, military and immigration records, photographs, maps, films and presidential papers, many of them digitized, some with typed transcriptions by volunteers.
 
-[Source page][t-national-archives]{: aria-label="Source page for National Archives Catalog"}
+[Source page][t-national-archives]
 
 **Download:** Open a record and download its digital copies, as images, PDFs, audio or video; the whole catalog is also offered as open data.
 
-**Reuse:** Choose the open items. Government records are in the public domain and may be used freely, and most digital images in the catalog need no permission; some donated materials may be under copyright, so check a record's notes.
+**Reuse:** Choose the open items. Government records are in the public domain and may be used freely. In a catalog record, look for Use Restriction Status and start with Unrestricted; for Undetermined, Restricted - Possibly or Restricted - Partly, read the record's notes before you publish. Being able to view a scan does not by itself give permission to reuse it.
 
 ### [National Gallery of Art Open Access][s-national-gallery] {#ok-national-gallery}
 
 Images and records of artworks at the National Gallery of Art in Washington, from the Middle Ages to today, with data on more than 130,000 works and the artists who made them.
 
-[Source page][t-national-gallery]{: aria-label="Source page for National Gallery of Art Open Access"}
+[Source page][t-national-gallery]
 
 **Download:** Download an image from an artwork's page; the data on every work and artist is offered on GitHub.
 
@@ -550,7 +550,7 @@ Images and records of artworks at the National Gallery of Art in Washington, fro
 
 Maps, photographs, prints, manuscripts, menus, sheet music and rare books from the New York Public Library, including the Green Book travel guides for Black motorists. Search with the public domain filter to see only what you may reuse.
 
-[Source page][t-nypl]{: aria-label="Source page for New York Public Library Digital Collections"}
+[Source page][t-nypl]
 
 **Download:** Download a public domain item at the highest resolution offered, from its page; the records are also available as data.
 
@@ -562,7 +562,7 @@ Maps, photographs, prints, manuscripts, menus, sheet music and rare books from t
 
 Images, records and 3D models from the Smithsonian's museums, archives and zoo: art, history, science and inventions. Each item keeps its museum's English record.
 
-[Source page][t-smithsonian]{: aria-label="Source page for Smithsonian Open Access"}
+[Source page][t-smithsonian]
 
 **Download:** Download an item's image, data or 3D file from its record.
 
@@ -574,7 +574,7 @@ Images, records and 3D models from the Smithsonian's museums, archives and zoo: 
 
 Images and records from Yale University's museums, libraries and archives, searched together in one place: art, rare books, manuscripts, natural history and more. Its museums include the Yale University Art Gallery and the Yale Center for British Art.
 
-[Source page][t-yale]{: aria-label="Source page for Yale Open Access Collections"}
+[Source page][t-yale]
 
 **Download:** Search the collections and download the image from an item's record.
 
@@ -588,7 +588,7 @@ Scholarly books, preprints and journal articles that are free to read and, where
 
 The preprint server, begun at Cornell University, where researchers in physics, mathematics, computer science, statistics and economics share papers, often before journals publish them. Most new work in these fields appears here first.
 
-[Source page][t-arxiv]{: aria-label="Source page for arXiv"}
+[Source page][t-arxiv]
 
 **Download:** Open a paper and download its PDF, or its HTML version when one is offered.
 
@@ -618,7 +618,7 @@ The open access library of the University of California's research: articles, bo
 
 Articles that teach statistical methods through worked examples in real software, such as R and Python. Look up a method, such as regression or missing data, to see both the reasoning and the code.
 
-[Source page][t-jss]{: aria-label="Source page for Journal of Statistical Software"}
+[Source page][t-jss]
 
 **Download:** Open an issue, choose an article and download its PDF.
 
@@ -636,7 +636,7 @@ An academic press, run by scholars, that publishes every book free to read onlin
 
 Journals of research in biology, medicine, public health and other sciences. Many articles begin with a summary in plain language of what was found and why it matters.
 
-[Source page][t-plos]{: aria-label="Source page for PLOS"}
+[Source page][t-plos]
 
 **Download:** Download an article as a PDF, or save its web page to move by headings.
 
@@ -684,7 +684,7 @@ A huge library of college textbooks in every subject, from chemistry, where it b
 
 A search engine for open teaching materials of every kind: lessons, units, readings, textbooks and whole courses, for every grade. It is a good place to look for material that fits a particular class.
 
-[Source page][t-oer-commons]{: aria-label="Source page for OER Commons"}
+[Source page][t-oer-commons]
 
 **Download:** Follow a resource to its provider and choose a file there.
 
@@ -714,7 +714,7 @@ A search across the open books that colleges and universities publish with Press
 
 Free college courses and the textbooks that go with them, in business, computer science, the sciences and the humanities. Its bookshelf keeps open textbooks from several publishers.
 
-[Source page][t-saylor-academy]{: aria-label="Source page for Saylor Academy"}
+[Source page][t-saylor-academy]
 
 **Download:** Download a textbook as a PDF or web pages from the bookshelf.
 
@@ -724,7 +724,7 @@ Free college courses and the textbooks that go with them, in business, computer 
 
 Textbooks and manuals written by volunteers, with an especially large shelf on programming and computing.
 
-[Source page][t-wikibooks]{: aria-label="Source page for Wikibooks"}
+[Source page][t-wikibooks]
 
 **Download:** Many books offer a printable version or a PDF; any page can be saved.
 
@@ -1001,7 +1001,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-bhl]: https://about.biodiversitylibrary.org/?p=1807
 [t-carpentries]: https://carpentries.org/license/
 [t-cdc-stacks]: https://stacks.cdc.gov/Content%20and%20Copyright
-[t-cern-open-data]: https://opendata.cern.ch/record/416
+[t-cern-open-data]: https://opendata.cern.ch/docs/terms-of-use
 [t-chronicling-america]: https://www.loc.gov/collections/chronicling-america/about-this-collection/rights-and-access/
 [t-commons-library]: https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/
 [t-data-gov-in]: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
