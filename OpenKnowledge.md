@@ -1,10 +1,10 @@
 ---
 title: "Open Knowledge"
-subtitle: "A Directory of 43 Collections of English Knowledge That Anyone May Download, Reuse and Share"
+subtitle: "A Directory of 45 Collections of English Knowledge That Anyone May Download, Reuse and Share"
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research and public records in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.2.0"
+version: "v1.3.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -18,7 +18,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-Open Knowledge is a directory of 43 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
+Open Knowledge is a directory of 45 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
 
 Open is more than free. Much of what is free on the web is free only to read: you may not copy it into a book you sell, read it aloud for a podcast, or adapt it for a class. The collections here are open in the sense of the [Open Definition][open-definition], which says knowledge is open when anyone is free to access, use, modify and share it. A license that asks for credit or share-alike still meets that test. One that forbids commercial use or changes does not.
 
@@ -38,6 +38,8 @@ Collections are grouped by kind, under a heading at level 2 for each group. Each
 
 After the groups come a short list of well-known sources that are free to read but not open, a few steps for reusing what you find, and two appendixes: every collection by title, and every collection by its terms, so you can start with those that ask the least.
 
+What this directory says about the public domain is true in the United States; check an item's status where you live. To publish an adaptation under terms of your own choosing, start with the collections that ask [nothing](#terms-none) or [only credit](#terms-credit).
+
 Each collection belongs to its publishers, who set its terms; a license can change, so check an item's own notice before you reuse it. This directory's own text and arrangement are available under [CC BY-SA 4.0][cc-by-sa].
 
 ## Table of Contents {#table-of-contents}
@@ -46,8 +48,8 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 - [By the Numbers](#by-the-numbers)
 - [Books and Audiobooks (6)](#cat-books-and-audiobooks)
 - [Coding and Data Skills (4)](#cat-coding-and-data-skills)
-- [Encyclopedias and Reference (4)](#cat-encyclopedias-and-reference)
-- [Government Publications (7)](#cat-government-publications)
+- [Encyclopedias and Reference (5)](#cat-encyclopedias-and-reference)
+- [Government Publications (8)](#cat-government-publications)
 - [Museum and Library Collections (7)](#cat-museum-and-library-collections)
 - [Research Books and Articles (7)](#cat-research-books-and-articles)
 - [Textbooks and Courses (8)](#cat-textbooks-and-courses)
@@ -58,10 +60,11 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 
 ## By the Numbers {#by-the-numbers}
 
-- 43 collections in 7 groups.
-- 16 collections ask nothing at all, 7 ask only for credit, and 5 ask for credit and share-alike; in the other 15, you choose the open items.
-- Textbooks and Courses is the largest group, with 8 collections, and 7 of them mix open and closed licenses, so choosing matters most there.
-- 5 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikipedia, Wikisource and Wiktionary.
+- 45 collections in 7 groups.
+- 15 collections ask nothing at all, 8 ask only for credit, and 6 ask for credit and share-alike; in the other 16, you choose the open items.
+- 23 collections need at most credit, so you may publish what you make from them under terms of your own choosing.
+- In Textbooks and Courses, 7 of the 8 collections mix open and closed licenses, so choosing matters most there. For material that needs only credit, filter for CC BY in the [Pressbooks Directory](#ok-pressbooks-directory) or No Strings Attached in [OER Commons](#ok-oer-commons).
+- 6 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikipedia, Wikisource, Wikivoyage and Wiktionary.
 
 ## Books and Audiobooks (6) {#cat-books-and-audiobooks}
 
@@ -177,7 +180,7 @@ The United States government's guidance on accessible technology: how to write a
 
 **Reuse:** Choose the open items. Guidance written by federal employees is in the public domain in the United States; examples, videos and resources credited to others keep their own terms.
 
-## Encyclopedias and Reference (4) {#cat-encyclopedias-and-reference}
+## Encyclopedias and Reference (5) {#cat-encyclopedias-and-reference}
 
 Articles, definitions, facts and figures to look things up in.
 
@@ -213,6 +216,16 @@ The free encyclopedia that anyone can edit, and the largest ever written in Engl
 
 **Size:** More than 7.1 million articles (2026)
 
+### [Wikivoyage][s-wikivoyage] {#ok-wikivoyage}
+
+A travel guide written by volunteers: how to get to and around cities and regions, what to see and do, and local customs. Its English edition also has phrasebooks and articles on topics such as rail travel.
+
+[Source page][t-wikivoyage]
+
+**Download:** Save a destination guide as a web page to read offline, and check details that change, such as prices and hours, before a trip.
+
+**Reuse:** Give credit and share alike. The text is under CC BY-SA 4.0, like Wikipedia's; photos and maps have their own licenses.
+
 ### [Wiktionary][s-wiktionary] {#ok-wiktionary}
 
 A dictionary of words in many languages, all explained in English, with meanings, pronunciations, word histories and translations. It is written by volunteers, like Wikipedia.
@@ -225,7 +238,7 @@ A dictionary of words in many languages, all explained in English, with meanings
 
 **Size:** More than 10 million entries (May 2026)
 
-## Government Publications (7) {#cat-government-publications}
+## Government Publications (8) {#cat-government-publications}
 
 Reports and documents from the governments and legislatures of the United States and the United Kingdom. United States federal works are in the public domain; United Kingdom ones ask only for credit.
 
@@ -269,6 +282,16 @@ The official home of federal publications from all three branches of government:
 
 **Reuse:** No conditions for works of the United States government, which are in the public domain. Some publications include material used with an owner's permission; GovInfo asks that you credit the agency that wrote a document.
 
+### [Hansard][s-hansard] {#ok-hansard}
+
+The edited record of what members of the United Kingdom Parliament said in debates in the Commons and the Lords, going back more than 200 years. To follow a bill, read the House of Commons Library's briefing on it beside the speeches for and against it.
+
+[Source page][t-hansard]
+
+**Download:** Choose the Commons or the Lords and a sitting date; save one debate as a web page, or download the whole day's sitting as a PDF.
+
+**Reuse:** Give credit. The Open Parliament Licence allows any use, even commercial, if you include its line, Contains Parliamentary information licensed under the Open Parliament Licence v3.0, and link to the licence where you can.
+
 ### [House of Commons Library Research Briefings][s-commons-library] {#ok-commons-library}
 
 Briefings written for members of the United Kingdom Parliament that explain bills, policies and public issues without taking sides. Compare briefings on one topic over the years to follow how a policy changed.
@@ -307,15 +330,15 @@ Artworks, objects, photographs, maps, newspapers and old texts, with images or f
 
 ### [Chronicling America][s-chronicling-america] {#ok-chronicling-america}
 
-Historic American newspapers, page by page and searchable word by word, from every state, Washington, D.C. and Puerto Rico, from 1789 to 1963. The Library of Congress and the National Endowment for the Humanities built it with state libraries and universities, and its librarians have written research guides on hundreds of topics the papers covered.
+Historic American newspapers, page by page and searchable word by word, from every state, Washington, D.C., Puerto Rico and the Virgin Islands, from 1736 to 1963. The Library of Congress and the National Endowment for the Humanities built it with state libraries and universities, and its librarians have written research guides on hundreds of topics the papers covered.
 
 [Source page][t-chronicling-america]
 
 **Download:** Open a page and download its text, PDF or image; the whole collection's text is also offered in bulk.
 
-**Reuse:** No conditions. The Library of Congress believes the newspapers are in the public domain or have no known copyright restrictions; a paper less than 95 years old may hold an item, such as a syndicated column, under someone else's copyright.
+**Reuse:** Choose the open items. Start with issues published before 1931, which are in the public domain in the United States. On later pages, check syndicated columns, cartoons and photographs one by one: the Library says it knows of no restrictions, but that is not a guarantee for every item.
 
-**Size:** More than 16 million pages (2020)
+**Size:** More than 23.7 million pages (April 2026)
 
 ### [Cleveland Museum of Art Open Access][s-cleveland-museum] {#ok-cleveland-museum}
 
@@ -391,7 +414,7 @@ The preprint server, begun at Cornell University, where researchers in physics, 
 
 **Download:** Open a paper and download its PDF, or its HTML version when one is offered.
 
-**Reuse:** Choose the open items. Each paper shows its license; choose CC BY, CC BY-SA or CC0. Most papers carry arXiv's own license, which allows no reuse without the author's permission.
+**Reuse:** Choose the open items. Each paper shows its license; choose CC BY, CC BY-SA or CC0. Most papers carry arXiv's own distribution license, which lets arXiv share a paper but gives readers no right to republish or adapt it.
 
 ### [Directory of Open Access Books][s-doab] {#ok-doab}
 
@@ -547,11 +570,15 @@ These well-known sources are free to read, and many people ask about them, but t
 ## Reusing What You Find {#reusing}
 
 1. **Check the exact item.** Read the license on the book, page or record itself, not only the site's general terms, and save its address, author, date and license with your copy.
-2. **Follow the license.** For CC BY, name the author and source, link the license, and say what you changed. For CC BY-SA, do the same, and share your own version under CC BY-SA too. Public domain and CC0 ask nothing, though credit is still a kindness to readers.
+2. **Follow the license.** For CC BY, name the author and source, link the license, and say what you changed. For CC BY-SA, do the same, and when you share an adaptation, such as an edited version or a translation, share it under CC BY-SA too; an unchanged article you include beside your own work keeps its license without passing it to your work. Public domain and CC0 ask nothing, though credit is still a kindness to readers.
 3. **Check each part.** A book may hold a photo, map or quotation under other terms. Leave out any part whose terms are unclear.
 4. **Keep a copy that works for you.** A free download may be one file or a page you save yourself. With a screen reader, an EPUB or a web page usually reads better than a scanned PDF.
 
-A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author Name, from Source Name, under CC BY 4.0; shortened, with review questions added.
+For example, if you shorten a chapter of BCcampus's Accessibility Toolkit and add examples, your credit could read:
+
+> Adapted from [Accessibility Toolkit, 2nd edition][x-toolkit] by Amanda Coolidge, Sue Doner, Tara Robertson and Josie Gray, published by BCcampus under [CC BY 4.0][x-by]. I shortened the chapter and added examples.
+
+Keep any other notices that come with what you reuse, and for government material, use the wording its licence gives.
 
 ## Appendix A: Collections by Title {#appendix-a-collections-by-title}
 
@@ -569,6 +596,7 @@ A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author N
 - [GOV.UK Research and Statistics](#ok-govuk) (Government Publications)
 - [Government Accountability Office Reports](#ok-gao) (Government Publications)
 - [GovInfo](#ok-govinfo) (Government Publications)
+- [Hansard](#ok-hansard) (Government Publications)
 - [House of Commons Library Research Briefings](#ok-commons-library) (Government Publications)
 - [Internet Archive Texts](#ok-internet-archive) (Books and Audiobooks)
 - [Journal of Statistical Software](#ok-jss) (Research Books and Articles)
@@ -596,14 +624,14 @@ A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author N
 - [Wikidata](#ok-wikidata) (Encyclopedias and Reference)
 - [Wikipedia](#ok-wikipedia) (Encyclopedias and Reference)
 - [Wikisource](#ok-wikisource) (Books and Audiobooks)
+- [Wikivoyage](#ok-wikivoyage) (Encyclopedias and Reference)
 - [Wiktionary](#ok-wiktionary) (Encyclopedias and Reference)
 - [Yale Open Access Collections](#ok-yale) (Museum and Library Collections)
 
 ## Appendix B: Collections by Terms {#appendix-b-collections-by-terms}
 
-### No conditions (16) {#terms-none}
+### No conditions (15) {#terms-none}
 
-- [Chronicling America](#ok-chronicling-america)
 - [Cleveland Museum of Art Open Access](#ok-cleveland-museum)
 - [Congressional Research Service Reports](#ok-crs-reports)
 - [Early English Books Online Text Creation Partnership](#ok-eebo-tcp)
@@ -620,28 +648,31 @@ A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author N
 - [Wikidata](#ok-wikidata)
 - [Yale Open Access Collections](#ok-yale)
 
-### Give credit (7) {#terms-credit}
+### Give credit (8) {#terms-credit}
 
 - [The Carpentries](#ok-carpentries)
 - [GOV.UK Research and Statistics](#ok-govuk)
+- [Hansard](#ok-hansard)
 - [House of Commons Library Research Briefings](#ok-commons-library)
 - [Journal of Statistical Software](#ok-jss)
 - [Our World in Data](#ok-our-world-in-data)
 - [PLOS](#ok-plos)
 - [Programming Historian](#ok-programming-historian)
 
-### Give credit and share alike (5) {#terms-share}
+### Give credit and share alike (6) {#terms-share}
 
 - [MDN Web Docs](#ok-mdn)
 - [Wikibooks](#ok-wikibooks)
 - [Wikipedia](#ok-wikipedia)
 - [Wikisource](#ok-wikisource)
+- [Wikivoyage](#ok-wikivoyage)
 - [Wiktionary](#ok-wiktionary)
 
-### Choose the open items (15) {#terms-choose}
+### Choose the open items (16) {#terms-choose}
 
 - [arXiv](#ok-arxiv)
 - [B.C. Open Collection](#ok-bccampus)
+- [Chronicling America](#ok-chronicling-america)
 - [Digital Public Library of America](#ok-dpla)
 - [Directory of Open Access Books](#ok-doab)
 - [eCampusOntario Open Library](#ok-ecampusontario)
@@ -683,6 +714,7 @@ A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author N
 [s-gao]: https://www.gao.gov/
 [s-govinfo]: https://www.govinfo.gov/
 [s-govuk]: https://www.gov.uk/search/research-and-statistics
+[s-hansard]: https://hansard.parliament.uk/
 [s-internet-archive]: https://archive.org/details/texts
 [s-jss]: https://www.jstatsoft.org/
 [s-libretexts]: https://libretexts.org/
@@ -709,6 +741,7 @@ A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author N
 [s-wikidata]: https://www.wikidata.org/
 [s-wikipedia]: https://en.wikipedia.org/
 [s-wikisource]: https://en.wikisource.org/
+[s-wikivoyage]: https://en.wikivoyage.org/
 [s-wiktionary]: https://en.wiktionary.org/
 [s-yale]: https://lux.collections.yale.edu/
 [t-arxiv]: https://info.arxiv.org/help/license/
@@ -719,6 +752,7 @@ A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author N
 [t-gao]: https://www.gao.gov/copyright
 [t-govinfo]: https://www.govinfo.gov/about/policies
 [t-govuk]: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+[t-hansard]: https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/
 [t-jss]: https://www.jstatsoft.org/index.php/jss/about
 [t-librivox]: https://librivox.org/pages/public-domain/
 [t-mdn]: https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
@@ -737,11 +771,14 @@ A sample credit for an adapted chapter: Adapted from "Chapter Title" by Author N
 [t-wikidata]: https://www.wikidata.org/wiki/Wikidata:Licensing
 [t-wikipedia]: https://en.wikipedia.org/wiki/Wikipedia:Copyrights
 [t-wikisource]: https://en.wikisource.org/wiki/Wikisource:Copyright_policy
+[t-wikivoyage]: https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft
 [t-wiktionary]: https://en.wiktionary.org/wiki/Wiktionary:Copyrights
 [t-yale]: https://lux.collections.yale.edu/content/open-access
+[x-by]: https://creativecommons.org/licenses/by/4.0/
 [x-congress]: https://www.congress.gov/
 [x-crs-help]: https://ask.loc.gov/law/faq/438559
 [x-kiwix]: https://get.kiwix.org/en/solutions/catalog/
 [x-pmc-license]: https://pmc.ncbi.nlm.nih.gov/tools/articles-by-license/
+[x-toolkit]: https://opentextbc.ca/accessibilitytoolkit/
 [x-wikidata-dumps]: https://www.wikidata.org/wiki/Wikidata:Database_download
 [x-wikidata-query]: https://query.wikidata.org/
