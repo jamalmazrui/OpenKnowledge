@@ -1,10 +1,10 @@
 ---
 title: "Open Knowledge"
-subtitle: "A Directory of 45 Collections of English Knowledge That Anyone May Download, Reuse and Share"
+subtitle: "A Directory of 53 Collections of English Knowledge That Anyone May Download, Reuse and Share"
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research and public records in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.3.1"
+version: "v1.6.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -18,7 +18,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-Open Knowledge is a directory of 45 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
+Open Knowledge is a directory of 53 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
 
 Open is more than free. Much of what is free on the web is free only to read: you may not copy it into a book you sell, read it aloud for a podcast, or adapt it for a class. The collections here are open in the sense of the [Open Definition][open-definition], which says knowledge is open when anyone is free to access, use, modify and share it. A license that asks for credit or share-alike still meets that test. One that forbids commercial use or changes does not.
 
@@ -47,9 +47,9 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 - [Introduction](#introduction)
 - [By the Numbers](#by-the-numbers)
 - [Books and Audiobooks (6)](#cat-books-and-audiobooks)
-- [Coding and Data Skills (4)](#cat-coding-and-data-skills)
+- [Coding and Data Skills (5)](#cat-coding-and-data-skills)
 - [Encyclopedias and Reference (5)](#cat-encyclopedias-and-reference)
-- [Government Publications (8)](#cat-government-publications)
+- [Government Publications (15)](#cat-government-publications)
 - [Museum and Library Collections (7)](#cat-museum-and-library-collections)
 - [Research Books and Articles (7)](#cat-research-books-and-articles)
 - [Textbooks and Courses (8)](#cat-textbooks-and-courses)
@@ -60,9 +60,9 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 
 ## By the Numbers {#by-the-numbers}
 
-- 45 collections in 7 groups.
-- 15 collections ask nothing at all, 8 ask only for credit, and 6 ask for credit and share-alike; in the other 16, you choose the open items.
-- 23 collections need at most credit, so you may publish what you make from them under terms of your own choosing.
+- 53 collections in 7 groups.
+- 15 collections ask nothing at all, 12 ask only for credit, and 6 ask for credit and share-alike; in the other 20, you choose the open items.
+- 27 collections need at most credit, so you may publish what you make from them under terms of your own choosing.
 - In Textbooks and Courses, 7 of the 8 collections mix open and closed licenses, so choosing matters most there. For material that needs only credit, filter for CC BY in the [Pressbooks Directory](#ok-pressbooks-directory) or No Strings Attached in [OER Commons](#ok-oer-commons).
 - 6 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikipedia, Wikisource, Wikivoyage and Wiktionary.
 
@@ -136,7 +136,7 @@ A library of source texts typed and checked by volunteers: books, speeches, laws
 
 **Size:** More than 1.1 million pages (June 2026)
 
-## Coding and Data Skills (4) {#cat-coding-and-data-skills}
+## Coding and Data Skills (5) {#cat-coding-and-data-skills}
 
 Lessons that teach programming, the web, accessibility and working with data, written to be followed step by step.
 
@@ -161,6 +161,18 @@ Mozilla's guides and references for building web pages: HTML, CSS, JavaScript an
 **Download:** Save any page as a web page. The whole text is also kept in a public repository on GitHub.
 
 **Reuse:** Give credit and share alike. The text is under CC BY-SA 2.5 or later, credited to Mozilla Contributors; code examples added since August 2010 carry no conditions at all.
+
+### [Microsoft Learn Documentation][s-microsoft-learn] {#ok-microsoft-learn}
+
+Microsoft's documentation for Windows, Office, Microsoft 365, Azure, .NET, Visual Studio and its other products, including its guides to accessibility features and to building accessible apps. Articles explain both how to use a product and how to program for it.
+
+[Source page][t-microsoft-learn]
+
+**Download:** Save an article as a web page, or download its Markdown source from the MicrosoftDocs repository on GitHub that its Edit link opens.
+
+**Reuse:** Choose the open items. Most documentation is kept in public MicrosoftDocs repositories on GitHub under CC BY 4.0, which asks only for credit, with code samples under the MIT License; check the repository's LICENSE file. Training modules, courseware, and articles with no public repository stay under Microsoft's own terms of use.
+
+**Size:** More than 800 public documentation repositories (2025)
 
 ### [Programming Historian][s-programming-historian] {#ok-programming-historian}
 
@@ -238,9 +250,19 @@ A dictionary of words in many languages, all explained in English, with meanings
 
 **Size:** More than 10 million entries (May 2026)
 
-## Government Publications (8) {#cat-government-publications}
+## Government Publications (15) {#cat-government-publications}
 
-Reports and documents from the governments and legislatures of the United States and the United Kingdom. United States federal works are in the public domain; United Kingdom ones ask only for credit.
+Reports, statistics and records from the governments of the United States, the United Kingdom, Canada, Australia, New Zealand and India, from the European Union, and from international organizations such as UNESCO and the World Bank. United States federal works are in the public domain; most of the others ask only for credit; a few vary by item.
+
+### [Australian Bureau of Statistics][s-abs] {#ok-abs}
+
+Australia's national statistics: the census, population, jobs, prices, health, housing and the economy, with articles that explain what the numbers mean. Each release comes with its data tables and notes on how the figures were gathered.
+
+[Source page][t-abs]
+
+**Download:** Open a release and save its web page, or download its data tables as spreadsheets; annual reports and papers come as PDFs.
+
+**Reuse:** Give credit. Material on the site is under CC BY 4.0, apart from the Coat of Arms, the ABS logo and trade marks; credit it as Source: Australian Bureau of Statistics, or Based on ABS data when you change it.
 
 ### [Congressional Research Service Reports][s-crs-reports] {#ok-crs-reports}
 
@@ -249,6 +271,16 @@ Reports written for members of Congress that explain laws, policies and current 
 **Download:** On [Congress.gov][x-congress], choose Search CRS Reports, open a report and download its PDF. The [Library of Congress explains][x-crs-help] where to find older reports.
 
 **Reuse:** No conditions. As works of the United States government, the reports are not under copyright and may be reproduced whole; a few include images from others, which need those owners' permission.
+
+### [EU Publications][s-eu-publications] {#ok-eu-publications}
+
+Reports, studies, statistics and guides from the institutions, agencies and bodies of the European Union, kept by its Publications Office. Most are published in English as well as the EU's other languages.
+
+[Source page][t-eu-publications]
+
+**Download:** Open a publication, choose English, and download it free as a PDF or another electronic format.
+
+**Reuse:** Choose the open items. The European Commission's own documents are under CC BY 4.0 by default, for any use with credit, and Eurostat allows commercial reuse of its publications with credit; publications of other EU institutions and parts owned by others may carry other terms, so check each copyright page.
 
 ### [GOV.UK Research and Statistics][s-govuk] {#ok-govuk}
 
@@ -312,6 +344,46 @@ Reports, guides and handbooks from the National Institute of Standards and Techn
 
 **Reuse:** No conditions in the United States for work by NIST employees, which is not under copyright here; NIST asks for credit. Its Standard Reference Data are an exception, under copyright, and so is work by contractors.
 
+### [Open Government Data Platform India][s-data-gov-in] {#ok-data-gov-in}
+
+Data published by the ministries, departments and agencies of the Government of India, in English: agriculture, education, health, transport, census counts and more, each data set with a description of what it holds.
+
+[Source page][t-data-gov-in]
+
+**Download:** Find a data set by sector or ministry and download it, usually as a CSV, spreadsheet or JSON file.
+
+**Reuse:** Give credit. The Government Open Data License - India allows any lawful use, even commercial, including adapting and publishing the data, if you credit the provider, the source and the license.
+
+### [Statistics Canada][s-statcan] {#ok-statcan}
+
+Canada's national statistics, in English and French: the census, population, jobs, prices, health and the economy, with analytical articles, reference guides and the data behind them.
+
+[Source page][t-statcan]
+
+**Download:** Open an article or table and save its web page, or download the table as a CSV file; publications come as web pages or PDFs.
+
+**Reuse:** Give credit. The Statistics Canada Open Licence lets you use, publish, distribute and even sell its information, if you credit Statistics Canada and do not suggest that it endorses you; third-party material keeps its own terms.
+
+### [Stats NZ][s-stats-nz] {#ok-stats-nz}
+
+New Zealand's national statistics, Tatauranga Aotearoa: the census, population, Māori and Pacific peoples, jobs, prices and the economy, with articles that explain each release.
+
+[Source page][t-stats-nz]
+
+**Download:** Open a release and save its web page, or download its data as CSV files or spreadsheets.
+
+**Reuse:** Give credit. Unless marked otherwise, its content is under CC BY 4.0; credit it to Stats NZ, and ask before reusing its photos, graphics or logos.
+
+### [UNESCO Open Access Repository][s-unesco] {#ok-unesco}
+
+Reports, books and research from UNESCO, the United Nations' agency for education, science and culture, in English and other languages. It holds major reports such as the Global Education Monitoring Report, and guidance such as UNESCO's Recommendation on Open Educational Resources.
+
+[Source page][t-unesco]
+
+**Download:** Search UNESDOC, open a document and download its PDF.
+
+**Reuse:** Choose the open items. Since 2013, UNESCO has released its new publications under Creative Commons IGO licenses, most of them CC BY-SA 3.0 IGO, which asks for credit and share-alike; check each document's copyright page, since some use other licenses and photos keep their owners' terms.
+
 ### [USGS Publications Warehouse][s-usgs] {#ok-usgs}
 
 Reports by the U.S. Geological Survey's scientists on earthquakes, water, minerals, land and wildlife, over more than a century. Search by a place name to learn the science of an area you know.
@@ -323,6 +395,16 @@ Reports by the U.S. Geological Survey's scientists on earthquakes, water, minera
 **Reuse:** No conditions. Work by the USGS is in the public domain, though it asks to be credited; photos and graphics marked as someone else's need their owners' permission.
 
 **Size:** More than 180,000 publications (December 2026)
+
+### [World Bank Open Knowledge Repository][s-world-bank] {#ok-world-bank}
+
+The World Bank's books, reports, working papers and data on development: poverty, education, health, energy, trade and the economies of every region. Its flagship reports, such as Global Economic Prospects, are here in full.
+
+[Source page][t-world-bank]
+
+**Download:** Open an item and download its PDF; the World Bank's data is offered separately on its open data site.
+
+**Reuse:** Choose the open items. Most items are under CC BY 4.0 or CC BY 3.0 IGO, which ask only for credit, but some are under noncommercial or no-derivatives licenses, so check the license on each item.
 
 ## Museum and Library Collections (7) {#cat-museum-and-library-collections}
 
@@ -561,11 +643,15 @@ These well-known sources are free to read, and many people ask about them, but t
 - [freeCodeCamp][n-freecodecamp]: Its software is open, under the BSD license, but its lessons are copyright freeCodeCamp. For open lessons on the web, see MDN Web Docs.
 - [Harvard Library Public Domain Corpus][n-harvard-library-public-domain-corpus]: About a million public domain books, given on request for noncommercial, educational and research use only. Many of the same books are in the Internet Archive and Project Gutenberg.
 - [Khan Academy][n-khan-academy]: Free to use for personal learning, but its terms forbid commercial use.
+- [Learn and Try Tool][n-learn-and-try-tool]: Raising the Floor's free guide to assistive technology and accessibility features for computers, tablets and phones, from the team once known for the Global Public Inclusive Infrastructure. It is free to use, but it states no open license, and its terms forbid duplicating or scraping it.
 - [MIT OpenCourseWare][n-mit-opencourseware]: Free and widely shared, but under CC BY-NC-SA, which forbids commercial use.
 - [NPR][n-npr]: Its stories may be copied for personal, noncommercial use; any other reuse needs NPR's permission.
 - [OpenStax][n-openstax]: Rice University's textbooks are moving to CC BY-NC-SA for new and updated editions. Earlier editions under CC BY are kept in LibreTexts and listed in the Open Textbook Library.
 - [PBS LearningMedia][n-pbs-learningmedia]: Free for teachers and students, but its licenses are for noncommercial, educational use, and many items may not be changed.
 - [Stanford Encyclopedia of Philosophy][n-stanford-encyclopedia-of-philosophy]: Free to read and download for yourself, but all rights are reserved, and sharing is limited to small groups and noncommercial use. For open philosophy, the Introduction to Philosophy series of textbooks from the Rebus Community is under CC BY, and is found through the Open Textbook Library and the Pressbooks Directory. For formal logic, the [Open Logic Project][x-open-logic] offers each chapter, course textbooks and a complete PDF, under [CC BY 4.0 unless otherwise noted][x-open-logic-license].
+- [Teach Access Curriculum Repository][n-teach-access-curriculum-repository]: More than 300 lessons, syllabi, slide decks and quizzes for teaching accessibility in college courses, made by faculty in the partnership of universities, tech companies and disability groups that Teach Access brings together. They are under CC BY-NC-SA 4.0, which forbids commercial use. For open lessons, see MDN Web Docs, Section508.gov and Microsoft Learn Documentation.
+- [United Nations iLibrary][n-united-nations-ilibrary]: The United Nations' publications may be copied, downloaded or printed for your own personal use; other reuse needs the UN's permission. For open reports from the UN family, see the UNESCO Open Access Repository and the World Bank Open Knowledge Repository.
+- [W3C documents][n-w3c-documents]: The specifications and other documents of the World Wide Web Consortium may be copied and shared with their notice, but its Document License grants no right to change them, except in software and its documentation; code examples in them are under W3C's open software license. For open lessons on HTML, CSS and accessibility, see MDN Web Docs.
 
 ## Reusing What You Find {#reusing}
 
@@ -583,6 +669,7 @@ Keep any other notices that come with what you reuse, and for government materia
 ## Appendix A: Collections by Title {#appendix-a-collections-by-title}
 
 - [arXiv](#ok-arxiv) (Research Books and Articles)
+- [Australian Bureau of Statistics](#ok-abs) (Government Publications)
 - [B.C. Open Collection](#ok-bccampus) (Textbooks and Courses)
 - [The Carpentries](#ok-carpentries) (Coding and Data Skills)
 - [Chronicling America](#ok-chronicling-america) (Museum and Library Collections)
@@ -593,6 +680,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Early English Books Online Text Creation Partnership](#ok-eebo-tcp) (Books and Audiobooks)
 - [eCampusOntario Open Library](#ok-ecampusontario) (Textbooks and Courses)
 - [eScholarship](#ok-escholarship) (Research Books and Articles)
+- [EU Publications](#ok-eu-publications) (Government Publications)
 - [GOV.UK Research and Statistics](#ok-govuk) (Government Publications)
 - [Government Accountability Office Reports](#ok-gao) (Government Publications)
 - [GovInfo](#ok-govinfo) (Government Publications)
@@ -604,10 +692,12 @@ Keep any other notices that come with what you reuse, and for government materia
 - [LibriVox](#ok-librivox) (Books and Audiobooks)
 - [MDN Web Docs](#ok-mdn) (Coding and Data Skills)
 - [Metropolitan Museum of Art Open Access](#ok-met-museum) (Museum and Library Collections)
+- [Microsoft Learn Documentation](#ok-microsoft-learn) (Coding and Data Skills)
 - [New York Public Library Digital Collections](#ok-nypl) (Museum and Library Collections)
 - [NIST Technical Series Publications](#ok-nist) (Government Publications)
 - [OER Commons](#ok-oer-commons) (Textbooks and Courses)
 - [Open Book Publishers](#ok-open-book-publishers) (Research Books and Articles)
+- [Open Government Data Platform India](#ok-data-gov-in) (Government Publications)
 - [Open Textbook Library](#ok-open-textbook-library) (Textbooks and Courses)
 - [Our World in Data](#ok-our-world-in-data) (Encyclopedias and Reference)
 - [PLOS](#ok-plos) (Research Books and Articles)
@@ -619,6 +709,9 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Section508.gov](#ok-section508) (Coding and Data Skills)
 - [Smithsonian Open Access](#ok-smithsonian) (Museum and Library Collections)
 - [Standard Ebooks](#ok-standard-ebooks) (Books and Audiobooks)
+- [Statistics Canada](#ok-statcan) (Government Publications)
+- [Stats NZ](#ok-stats-nz) (Government Publications)
+- [UNESCO Open Access Repository](#ok-unesco) (Government Publications)
 - [USGS Publications Warehouse](#ok-usgs) (Government Publications)
 - [Wikibooks](#ok-wikibooks) (Textbooks and Courses)
 - [Wikidata](#ok-wikidata) (Encyclopedias and Reference)
@@ -626,6 +719,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikisource](#ok-wikisource) (Books and Audiobooks)
 - [Wikivoyage](#ok-wikivoyage) (Encyclopedias and Reference)
 - [Wiktionary](#ok-wiktionary) (Encyclopedias and Reference)
+- [World Bank Open Knowledge Repository](#ok-world-bank) (Government Publications)
 - [Yale Open Access Collections](#ok-yale) (Museum and Library Collections)
 
 ## Appendix B: Collections by Terms {#appendix-b-collections-by-terms}
@@ -648,16 +742,20 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikidata](#ok-wikidata)
 - [Yale Open Access Collections](#ok-yale)
 
-### Give credit (8) {#terms-credit}
+### Give credit (12) {#terms-credit}
 
+- [Australian Bureau of Statistics](#ok-abs)
 - [The Carpentries](#ok-carpentries)
 - [GOV.UK Research and Statistics](#ok-govuk)
 - [Hansard](#ok-hansard)
 - [House of Commons Library Research Briefings](#ok-commons-library)
 - [Journal of Statistical Software](#ok-jss)
+- [Open Government Data Platform India](#ok-data-gov-in)
 - [Our World in Data](#ok-our-world-in-data)
 - [PLOS](#ok-plos)
 - [Programming Historian](#ok-programming-historian)
+- [Statistics Canada](#ok-statcan)
+- [Stats NZ](#ok-stats-nz)
 
 ### Give credit and share alike (6) {#terms-share}
 
@@ -668,7 +766,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikivoyage](#ok-wikivoyage)
 - [Wiktionary](#ok-wiktionary)
 
-### Choose the open items (16) {#terms-choose}
+### Choose the open items (20) {#terms-choose}
 
 - [arXiv](#ok-arxiv)
 - [B.C. Open Collection](#ok-bccampus)
@@ -677,8 +775,10 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Directory of Open Access Books](#ok-doab)
 - [eCampusOntario Open Library](#ok-ecampusontario)
 - [eScholarship](#ok-escholarship)
+- [EU Publications](#ok-eu-publications)
 - [Internet Archive Texts](#ok-internet-archive)
 - [LibreTexts](#ok-libretexts)
+- [Microsoft Learn Documentation](#ok-microsoft-learn)
 - [OER Commons](#ok-oer-commons)
 - [Open Book Publishers](#ok-open-book-publishers)
 - [Open Textbook Library](#ok-open-textbook-library)
@@ -686,6 +786,8 @@ Keep any other notices that come with what you reuse, and for government materia
 - [PubMed Central Open Access Subset](#ok-pmc-open-access)
 - [Saylor Academy](#ok-saylor-academy)
 - [Section508.gov](#ok-section508)
+- [UNESCO Open Access Repository](#ok-unesco)
+- [World Bank Open Knowledge Repository](#ok-world-bank)
 
 [cc-by-sa]: https://creativecommons.org/licenses/by-sa/4.0/
 [n-bbc]: https://www.bbc.co.uk/
@@ -693,12 +795,17 @@ Keep any other notices that come with what you reuse, and for government materia
 [n-freecodecamp]: https://www.freecodecamp.org/
 [n-harvard-library-public-domain-corpus]: https://library.harvard.edu/services-tools/harvard-library-public-domain-corpus
 [n-khan-academy]: https://www.khanacademy.org/
+[n-learn-and-try-tool]: http://learnandtry.org
 [n-mit-opencourseware]: https://ocw.mit.edu/
 [n-npr]: https://www.npr.org/
 [n-openstax]: https://openstax.org/
 [n-pbs-learningmedia]: https://www.pbslearningmedia.org/
 [n-stanford-encyclopedia-of-philosophy]: https://plato.stanford.edu/
+[n-teach-access-curriculum-repository]: https://teachaccess.org/curriculum-repository/
+[n-united-nations-ilibrary]: https://www.un-ilibrary.org/copyright
+[n-w3c-documents]: https://www.w3.org/copyright/document-license/
 [open-definition]: https://opendefinition.org/od/2.1/en/
+[s-abs]: https://www.abs.gov.au/
 [s-arxiv]: https://arxiv.org/
 [s-bccampus]: https://collection.bccampus.ca/
 [s-carpentries]: https://carpentries.org/lessons/
@@ -706,11 +813,13 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-cleveland-museum]: https://www.clevelandart.org/open-access
 [s-commons-library]: https://commonslibrary.parliament.uk/research-briefings/
 [s-crs-reports]: https://crsreports.congress.gov/
+[s-data-gov-in]: https://data.gov.in/
 [s-doab]: https://www.doabooks.org/
 [s-dpla]: https://dp.la/
 [s-ecampusontario]: https://openlibrary.ecampusontario.ca/
 [s-eebo-tcp]: https://ota.ox.ac.uk/llds/xmlui/handle/20.500.14106/5
 [s-escholarship]: https://escholarship.org/
+[s-eu-publications]: https://op.europa.eu/en/web/general-publications/publications
 [s-gao]: https://www.gao.gov/
 [s-govinfo]: https://www.govinfo.gov/
 [s-govuk]: https://www.gov.uk/search/research-and-statistics
@@ -721,6 +830,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-librivox]: https://librivox.org/
 [s-mdn]: https://developer.mozilla.org/en-US/
 [s-met-museum]: https://www.metmuseum.org/hubs/open-access
+[s-microsoft-learn]: https://learn.microsoft.com/
 [s-nist]: https://www.nist.gov/node/423566
 [s-nypl]: https://digitalcollections.nypl.org/
 [s-oer-commons]: https://oercommons.org/
@@ -736,6 +846,9 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-section508]: https://www.section508.gov/
 [s-smithsonian]: https://www.si.edu/openaccess
 [s-standard-ebooks]: https://standardebooks.org/ebooks
+[s-statcan]: https://www.statcan.gc.ca/en/start
+[s-stats-nz]: https://www.stats.govt.nz/
+[s-unesco]: https://unesdoc.unesco.org/
 [s-usgs]: https://pubs.usgs.gov/
 [s-wikibooks]: https://en.wikibooks.org/
 [s-wikidata]: https://www.wikidata.org/
@@ -743,12 +856,16 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-wikisource]: https://en.wikisource.org/
 [s-wikivoyage]: https://en.wikivoyage.org/
 [s-wiktionary]: https://en.wiktionary.org/
+[s-world-bank]: https://openknowledge.worldbank.org/
 [s-yale]: https://lux.collections.yale.edu/
+[t-abs]: https://www.abs.gov.au/ccby
 [t-arxiv]: https://info.arxiv.org/help/license/
 [t-carpentries]: https://carpentries.org/license/
 [t-chronicling-america]: https://www.loc.gov/collections/chronicling-america/about-this-collection/rights-and-access/
 [t-commons-library]: https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/
+[t-data-gov-in]: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
 [t-dpla]: https://dp.la/about/terms-conditions
+[t-eu-publications]: https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
 [t-gao]: https://www.gao.gov/copyright
 [t-govinfo]: https://www.govinfo.gov/about/policies
 [t-govuk]: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
@@ -756,6 +873,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-jss]: https://www.jstatsoft.org/index.php/jss/about
 [t-librivox]: https://librivox.org/pages/public-domain/
 [t-mdn]: https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+[t-microsoft-learn]: https://github.com/MicrosoftDocs
 [t-nist]: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
 [t-nypl]: https://digitalcollections.nypl.org/about
 [t-oer-commons]: https://help.oercommons.org/support/solutions/articles/42000120234-usage-rights
@@ -766,6 +884,9 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-saylor-academy]: https://saylor.org/open/licensinginformation
 [t-smithsonian]: https://www.si.edu/openaccess/faq
 [t-standard-ebooks]: https://standardebooks.org/about
+[t-statcan]: https://www.statcan.gc.ca/en/reference/licence
+[t-stats-nz]: https://census.govt.nz/copyright/
+[t-unesco]: https://en.unesco.org/open-access/
 [t-usgs]: https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted
 [t-wikibooks]: https://en.wikibooks.org/wiki/Wikibooks:Copyrights
 [t-wikidata]: https://www.wikidata.org/wiki/Wikidata:Licensing
@@ -773,6 +894,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-wikisource]: https://en.wikisource.org/wiki/Wikisource:Copyright_policy
 [t-wikivoyage]: https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft
 [t-wiktionary]: https://en.wiktionary.org/wiki/Wiktionary:Copyrights
+[t-world-bank]: https://www.worldbank.org/ext/en/legal/terms-conditions/open-knowledge-repository
 [t-yale]: https://lux.collections.yale.edu/content/open-access
 [x-by]: https://creativecommons.org/licenses/by/4.0/
 [x-congress]: https://www.congress.gov/
