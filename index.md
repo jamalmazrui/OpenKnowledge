@@ -1,10 +1,10 @@
 ---
 title: "Open Knowledge"
-subtitle: "A Directory of 62 Collections of English Knowledge That Anyone May Download, Reuse and Share"
+subtitle: "A Directory of 64 Collections of English Knowledge That Anyone May Download, Reuse and Share"
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research and public records in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.10.1"
+version: "v1.12.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,11 +16,11 @@ keywords:
   - Creative Commons
 ---
 
-Version 1.10.1, December 2026
+Version 1.12.1, December 2026
 
 ## Introduction {#introduction}
 
-Open Knowledge is a directory of 62 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
+Open Knowledge is a directory of 64 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
 
 Open is more than free. Much of what is free on the web is free only to read: you may not copy it into a book you sell, read it aloud for a podcast, or adapt it for a class. The collections here are open in the sense of the [Open Definition][open-definition], which says knowledge is open when anyone is free to access, use, modify and share it. A license that asks for credit or share-alike still meets that test. One that forbids commercial use or changes does not.
 
@@ -51,9 +51,9 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 - [Books and Audiobooks (6)](#cat-books-and-audiobooks)
 - [Coding and Data Skills (7)](#cat-coding-and-data-skills)
 - [Encyclopedias and Reference (5)](#cat-encyclopedias-and-reference)
-- [Government Publications (17)](#cat-government-publications)
+- [Government Publications (18)](#cat-government-publications)
 - [Museum and Library Collections (12)](#cat-museum-and-library-collections)
-- [Research Books and Articles (7)](#cat-research-books-and-articles)
+- [Research Books and Articles (8)](#cat-research-books-and-articles)
 - [Textbooks and Courses (8)](#cat-textbooks-and-courses)
 - [Free to Read, Not Open](#not-open)
 - [Reusing What You Find](#reusing)
@@ -62,9 +62,9 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 
 ## By the Numbers {#by-the-numbers}
 
-- 62 collections in 7 groups.
-- 19 collections ask nothing at all, 12 ask only for credit, and 6 ask for credit and share-alike; in the other 25, you choose the open items.
-- For a project you want to publish under your own terms, start with the 31 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
+- 64 collections in 7 groups.
+- 20 collections ask nothing at all, 12 ask only for credit, and 6 ask for credit and share-alike; in the other 26, you choose the open items.
+- For a project you want to publish under your own terms, start with the 32 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
 - In Textbooks and Courses, 7 of the 8 collections mix open and closed licenses, so choosing matters most there. For material that needs only credit, filter for CC BY in the [Pressbooks Directory](#ok-pressbooks-directory) or No Strings Attached in [OER Commons](#ok-oer-commons).
 - 6 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikipedia, Wikisource, Wikivoyage and Wiktionary.
 
@@ -272,7 +272,7 @@ A dictionary of words in many languages, all explained in English, with meanings
 
 **Size:** More than 10 million entries (May 2026)
 
-## Government Publications (17) {#cat-government-publications}
+## Government Publications (18) {#cat-government-publications}
 
 Reports, statistics and records from the governments of the United States, the United Kingdom, Canada, Australia, New Zealand and India, from the European Union, and from international organizations such as UNESCO and the World Bank. United States federal works are in the public domain; most of the others ask only for credit; a few vary by item.
 
@@ -365,6 +365,16 @@ Briefings written for members of the United Kingdom Parliament that explain bill
 **Download:** Open a briefing and download its PDF; the web summary links the laws and data behind it.
 
 **Reuse:** Give credit. The Open Parliament Licence allows any use, even commercial, if you include its line: Contains Parliamentary information licensed under the Open Parliament Licence v3.0.
+
+### [Institute of Education Sciences][s-ies] {#ok-ies}
+
+The research and statistics arm of the Department of Education: the National Center for Education Statistics and the Nation's Report Card, the What Works Clearinghouse's reviews of which teaching practices have evidence behind them, and the reports of the Regional Educational Laboratories.
+
+[Source page][t-ies]{: aria-label="Source page for Institute of Education Sciences"}
+
+**Download:** Open a report and download its PDF, or a data table as a spreadsheet; the What Works Clearinghouse's practice guides are written for teachers.
+
+**Reuse:** No conditions for information on its websites, which unless stated otherwise is in the public domain and may be reproduced, published or otherwise used without permission; studies by others that the What Works Clearinghouse reviews belong to their authors.
 
 ### [National Park Service Publications][s-nps] {#ok-nps}
 
@@ -580,7 +590,7 @@ Images and records from Yale University's museums, libraries and archives, searc
 
 **Reuse:** No conditions for images of works in the public domain, which Yale makes available for use without limitations. It asks that you credit the work as the museum, library or archive gives it, and some items are restricted.
 
-## Research Books and Articles (7) {#cat-research-books-and-articles}
+## Research Books and Articles (8) {#cat-research-books-and-articles}
 
 Scholarly books, preprints and journal articles that are free to read and, where their licenses say so, to reuse.
 
@@ -649,6 +659,16 @@ Medical and life science articles from the National Library of Medicine's archiv
 **Download:** Search with a license filter, such as accessibility AND cc by license[filter], as [PMC explains][x-pmc-license]; then save the article's page or PDF. Bulk downloads must use the archive's own services, such as its cloud service or API.
 
 **Reuse:** Choose the open items. Licenses differ by article, and some forbid commercial use; choose those under CC BY or CC0.
+
+### [Zenodo][s-zenodo] {#ok-zenodo}
+
+CERN's open repository for research of every kind: papers, reports, theses, presentations, data and software, from researchers in every field who need a lasting home for their work, each with a citable DOI.
+
+[Source page][t-zenodo]{: aria-label="Source page for Zenodo"}
+
+**Download:** Open a record and download its files; search can be limited to open access records.
+
+**Reuse:** Choose the open items. Each record states its license, and the default is CC BY 4.0, which asks only for credit; some records use other licenses or are closed, so check the license on the record.
 
 ## Textbooks and Courses (8) {#cat-textbooks-and-courses}
 
@@ -738,17 +758,21 @@ These well-known sources are free to read, and many people ask about them, but t
 - [Amnesty International][n-amnesty-international]: Its reports on human rights are under CC BY-NC-ND 4.0, which forbids commercial use and changes.
 - [BBC][n-bbc]: Its programs and articles are for personal, noncommercial use; reuse needs the BBC's permission.
 - [Cambridge University Press open access books][n-cambridge-university-press-open-access-books]: Free to read, but most use CC BY-NC-ND or CC BY-NC, which forbid commercial use. Its books under CC BY are listed in the Directory of Open Access Books.
+- [Employer Assistance and Resource Network on Disability Inclusion][n-employer-assistance-and-resource-network-on-disability-inclusion]: AskEARN, the Department of Labor's free guide for employers on recruiting, hiring, keeping and advancing people with disabilities, with checklists, policy guides and courses; it is run by a grantee rather than written by federal employees, and it states no license for reuse.
 - [ERIC][n-eric]: The Department of Education's library of education research, with hundreds of thousands of free full texts; their authors or publishers keep the copyright and let ERIC show them, so reuse beyond fair use needs their permission.
 - [freeCodeCamp][n-freecodecamp]: Its software is open, under the BSD license, but its lessons are copyright freeCodeCamp. For open lessons on the web, see MDN Web Docs.
 - [Harvard Library Public Domain Corpus][n-harvard-library-public-domain-corpus]: About a million public domain books, given on request for noncommercial, educational and research use only. Many of the same books are in the Internet Archive and Project Gutenberg.
 - [International Committee of the Red Cross][n-international-committee-of-the-red-cross]: Its documents may be copied whole for personal and noncommercial use, but changes are not allowed, and commercial use needs its written permission.
+- [Job Accommodation Network][n-job-accommodation-network]: The Department of Labor's free guide to workplace accommodations for people with disabilities, with an A to Z of disabilities and accommodations; it asks that its materials not be reproduced for profit or changed in substance, so it is not open.
 - [Khan Academy][n-khan-academy]: Free to use for personal learning, but its terms forbid commercial use.
 - [Learn and Try Tool][n-learn-and-try-tool]: Raising the Floor's free guide to assistive technology and accessibility features for computers, tablets and phones, from the team once known for the Global Public Inclusive Infrastructure. It is free to use, but it states no open license, and its terms forbid duplicating or scraping it.
 - [MIT OpenCourseWare][n-mit-opencourseware]: Free and widely shared, but under CC BY-NC-SA, which forbids commercial use.
 - [NPR][n-npr]: Its stories may be copied for personal, noncommercial use; any other reuse needs NPR's permission.
+- [NSF Public Access Repository][n-nsf-public-access-repository]: The National Science Foundation's repository of articles and papers from research it funds, free to read and download, but each stays under its authors' or publisher's copyright, and the repository states no license for reuse.
 - [OpenLearn][n-openlearn]: Nearly a thousand free courses from the Open University in the United Kingdom, under CC BY-NC-SA 4.0, which forbids commercial use. For open courses, see Saylor Academy's open titles, the Open Textbook Library and LibreTexts.
 - [OpenStax][n-openstax]: Rice University's textbooks are moving to CC BY-NC-SA for new and updated editions. Earlier editions under CC BY are kept in LibreTexts and listed in the Open Textbook Library.
 - [PBS LearningMedia][n-pbs-learningmedia]: Free for teachers and students, but its licenses are for noncommercial, educational use, and many items may not be changed.
+- [ResearchGate][n-researchgate]: A social network where researchers post their papers; each paper stays under its author's or publisher's copyright, many uploads have been found to infringe a publisher's rights, and some downloads need an account. For open papers, see arXiv, PLOS, Zenodo and the PubMed Central Open Access Subset.
 - [Stanford Encyclopedia of Philosophy][n-stanford-encyclopedia-of-philosophy]: Free to read and download for yourself, but all rights are reserved, and sharing is limited to small groups and noncommercial use. For open philosophy, the Introduction to Philosophy series of textbooks from the Rebus Community is under CC BY, and is found through the Open Textbook Library and the Pressbooks Directory. For formal logic, the [Open Logic Project][x-open-logic] offers each chapter, course textbooks and a complete PDF, under [CC BY 4.0 unless otherwise noted][x-open-logic-license].
 - [Teach Access Curriculum Repository][n-teach-access-curriculum-repository]: More than 300 lessons, syllabi, slide decks and quizzes for teaching accessibility in college courses, made by faculty in the partnership of universities, tech companies and disability groups that Teach Access brings together. They are under CC BY-NC-SA 4.0, which forbids commercial use. For open lessons, see MDN Web Docs, Section508.gov and Microsoft Learn Documentation.
 - [United Nations iLibrary][n-united-nations-ilibrary]: The United Nations' publications may be copied, downloaded or printed for your own personal use; other reuse needs the UN's permission. For open reports from the UN family, see the UNESCO Open Access Repository and the World Bank Open Knowledge Repository.
@@ -795,6 +819,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [GovInfo](#ok-govinfo) (Government Publications)
 - [Hansard](#ok-hansard) (Government Publications)
 - [House of Commons Library Research Briefings](#ok-commons-library) (Government Publications)
+- [Institute of Education Sciences](#ok-ies) (Government Publications)
 - [Internet Archive Texts](#ok-internet-archive) (Books and Audiobooks)
 - [Journal of Statistical Software](#ok-jss) (Research Books and Articles)
 - [LibreTexts](#ok-libretexts) (Textbooks and Courses)
@@ -833,10 +858,11 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wiktionary](#ok-wiktionary) (Encyclopedias and Reference)
 - [World Bank Open Knowledge Repository](#ok-world-bank) (Government Publications)
 - [Yale Open Access Collections](#ok-yale) (Museum and Library Collections)
+- [Zenodo](#ok-zenodo) (Research Books and Articles)
 
 ## Appendix B: Collections by Terms {#appendix-b-collections-by-terms}
 
-### No conditions (19) {#terms-none}
+### No conditions (20) {#terms-none}
 
 - [Art Institute of Chicago Open Access](#ok-art-institute-chicago)
 - [CERN Open Data Portal](#ok-cern-open-data)
@@ -846,6 +872,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Early English Books Online Text Creation Partnership](#ok-eebo-tcp)
 - [Government Accountability Office Reports](#ok-gao)
 - [GovInfo](#ok-govinfo)
+- [Institute of Education Sciences](#ok-ies)
 - [LibriVox](#ok-librivox)
 - [Metropolitan Museum of Art Open Access](#ok-met-museum)
 - [National Gallery of Art Open Access](#ok-national-gallery)
@@ -882,7 +909,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikivoyage](#ok-wikivoyage)
 - [Wiktionary](#ok-wiktionary)
 
-### Choose the open items (25) {#terms-choose}
+### Choose the open items (26) {#terms-choose}
 
 - [arXiv](#ok-arxiv)
 - [B.C. Open Collection](#ok-bccampus)
@@ -909,23 +936,28 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Section508.gov](#ok-section508)
 - [UNESCO Open Access Repository](#ok-unesco)
 - [World Bank Open Knowledge Repository](#ok-world-bank)
+- [Zenodo](#ok-zenodo)
 
 [cc-by-sa]: https://creativecommons.org/licenses/by-sa/4.0/
 [n-american-library-association-publications]: https://www.ala.org/aboutala/contactus/rights
 [n-amnesty-international]: https://www.amnesty.org/en/about-us/permissions/
 [n-bbc]: https://www.bbc.co.uk/
 [n-cambridge-university-press-open-access-books]: https://www.cambridge.org/core/open-research/open-access-books
+[n-employer-assistance-and-resource-network-on-disability-inclusion]: https://askearn.org/
 [n-eric]: https://eric.ed.gov/
 [n-freecodecamp]: https://www.freecodecamp.org/
 [n-harvard-library-public-domain-corpus]: https://library.harvard.edu/services-tools/harvard-library-public-domain-corpus
 [n-international-committee-of-the-red-cross]: https://icrc.org/en/copyright-and-terms-use
+[n-job-accommodation-network]: https://askjan.org/
 [n-khan-academy]: https://www.khanacademy.org/
 [n-learn-and-try-tool]: http://learnandtry.org
 [n-mit-opencourseware]: https://ocw.mit.edu/
 [n-npr]: https://www.npr.org/
+[n-nsf-public-access-repository]: https://par.nsf.gov/
 [n-openlearn]: https://about.open.ac.uk/strategy-and-policies/policies-and-statements/copyright-openlearn
 [n-openstax]: https://openstax.org/
 [n-pbs-learningmedia]: https://www.pbslearningmedia.org/
+[n-researchgate]: https://help.researchgate.net/copyright/copyright-and-researchgate
 [n-stanford-encyclopedia-of-philosophy]: https://plato.stanford.edu/
 [n-teach-access-curriculum-repository]: https://teachaccess.org/curriculum-repository/
 [n-united-nations-ilibrary]: https://www.un-ilibrary.org/copyright
@@ -958,6 +990,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-govinfo]: https://www.govinfo.gov/
 [s-govuk]: https://www.gov.uk/search/research-and-statistics
 [s-hansard]: https://hansard.parliament.uk/
+[s-ies]: https://ies.ed.gov/
 [s-internet-archive]: https://archive.org/details/texts
 [s-jss]: https://www.jstatsoft.org/
 [s-libretexts]: https://libretexts.org/
@@ -995,6 +1028,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-wiktionary]: https://en.wiktionary.org/
 [s-world-bank]: https://openknowledge.worldbank.org/
 [s-yale]: https://lux.collections.yale.edu/
+[s-zenodo]: https://zenodo.org/
 [t-abs]: https://www.abs.gov.au/ccby
 [t-art-institute-chicago]: https://www.artic.edu/open-access/open-access-images
 [t-arxiv]: https://info.arxiv.org/help/license/
@@ -1013,6 +1047,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-govinfo]: https://www.govinfo.gov/about/policies
 [t-govuk]: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 [t-hansard]: https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/
+[t-ies]: https://ies.ed.gov/ncee/WWC/PermissionsAndDisclaimers
 [t-jss]: https://www.jstatsoft.org/index.php/jss/about
 [t-librivox]: https://librivox.org/pages/public-domain/
 [t-mdn]: https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
@@ -1042,6 +1077,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-wiktionary]: https://en.wiktionary.org/wiki/Wiktionary:Copyrights
 [t-world-bank]: https://www.worldbank.org/ext/en/legal/terms-conditions/open-knowledge-repository
 [t-yale]: https://lux.collections.yale.edu/content/open-access
+[t-zenodo]: https://help.zenodo.org/docs/deposit/describe-records/licenses
 [x-by]: https://creativecommons.org/licenses/by/4.0/
 [x-congress]: https://www.congress.gov/
 [x-crs-help]: https://ask.loc.gov/law/faq/438559
