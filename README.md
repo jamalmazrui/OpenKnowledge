@@ -1,6 +1,6 @@
 # Open Knowledge
 
-A Directory of 71 Collections of English Knowledge That Anyone May Download, Reuse and Share
+A Directory of 72 Collections of English Knowledge That Anyone May Download, Reuse and Share
 
 Read the full guide as a web page at https://jamalmazrui.github.io/OpenKnowledge/
 

@@ -1,10 +1,10 @@
 ---
 title: "Open Knowledge"
-subtitle: "A Directory of 71 Collections of English Knowledge That Anyone May Download, Reuse and Share"
+subtitle: "A Directory of 72 Collections of English Knowledge That Anyone May Download, Reuse and Share"
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research and public records in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.13.0"
+version: "v1.14.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,11 +16,11 @@ keywords:
   - Creative Commons
 ---
 
-Version 1.13.0, December 2026
+Version 1.14.0, December 2026
 
 ## Introduction {#introduction}
 
-Open Knowledge is a directory of 71 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
+Open Knowledge is a directory of 72 large collections of English writing, recordings and data that anyone may download, use, change and share, for any purpose, even to sell. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
 
 Open is more than free. Much of what is free on the web is free only to read: you may not copy it into a book you sell, read it aloud for a podcast, or adapt it for a class. The collections here are open in the sense of the [Open Definition][open-definition], which says knowledge is open when anyone is free to access, use, modify and share it. A license that asks for credit or share-alike still meets that test. One that forbids commercial use or changes does not.
 
@@ -53,7 +53,7 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 - [Encyclopedias and Reference (6)](#cat-encyclopedias-and-reference)
 - [Government Publications (20)](#cat-government-publications)
 - [Museum and Library Collections (13)](#cat-museum-and-library-collections)
-- [Research Books and Articles (9)](#cat-research-books-and-articles)
+- [Research Books and Articles (10)](#cat-research-books-and-articles)
 - [Textbooks and Courses (9)](#cat-textbooks-and-courses)
 - [Free to Read, Not Open](#not-open)
 - [Reusing What You Find](#reusing)
@@ -62,9 +62,9 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 
 ## By the Numbers {#by-the-numbers}
 
-- 71 collections in 7 groups.
-- 21 collections ask nothing at all, 15 ask only for credit, and 6 ask for credit and share-alike; in the other 29, you choose the open items.
-- For a project you want to publish under your own terms, start with the 36 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
+- 72 collections in 7 groups.
+- 21 collections ask nothing at all, 16 ask only for credit, and 6 ask for credit and share-alike; in the other 29, you choose the open items.
+- For a project you want to publish under your own terms, start with the 37 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
 - In Textbooks and Courses, 8 of the 9 collections mix open and closed licenses, so choosing matters most there. For material that needs only credit, filter for CC BY in the [Pressbooks Directory](#ok-pressbooks-directory) or No Strings Attached in [OER Commons](#ok-oer-commons).
 - 6 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikipedia, Wikisource, Wikivoyage and Wiktionary.
 
@@ -644,7 +644,7 @@ Images and records from Yale University's museums, libraries and archives, searc
 
 **Reuse:** No conditions for images of works in the public domain, which Yale makes available for use without limitations. It asks that you credit the work as the museum, library or archive gives it, and some items are restricted.
 
-## Research Books and Articles (9) {#cat-research-books-and-articles}
+## Research Books and Articles (10) {#cat-research-books-and-articles}
 
 Scholarly books, preprints and journal articles that are free to read and, where their licenses say so, to reuse.
 
@@ -687,6 +687,18 @@ A repository where researchers and institutions share papers, posters, presentat
 **Download:** Search, open a record and download its files; anything published publicly can be downloaded without signing in.
 
 **Reuse:** Choose the open items. Most items are under CC0 or CC BY, and code under open source licenses, but institutional Figshare sites allow others; check the license on the record and skip any marked NC or ND. Its catalog data is CC0.
+
+### [Frontiers][s-frontiers] {#ok-frontiers}
+
+A publisher whose journals are all open access, in science, health, technology, the humanities and the social sciences. Frontiers in Psychology covers wellbeing, emotion, motivation and much more.
+
+[Source page][t-frontiers]
+
+**Download:** Download an article as a PDF, or save its web page to move by headings.
+
+**Reuse:** Give credit. Every article, Research Topic and ebook is under CC BY, though an image or quotation from elsewhere may keep its own terms.
+
+**Size:** Hundreds of thousands of articles (December 2026)
 
 ### [Journal of Statistical Software][s-jss] {#ok-jss}
 
@@ -891,6 +903,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [EU Publications](#ok-eu-publications) (Government Publications)
 - [Figshare](#ok-figshare) (Research Books and Articles)
 - [Fish and Wildlife Service Library](#ok-fws-library) (Museum and Library Collections)
+- [Frontiers](#ok-frontiers) (Research Books and Articles)
 - [Getty Museum Open Content](#ok-getty) (Museum and Library Collections)
 - [GOV.UK Research and Statistics](#ok-govuk) (Government Publications)
 - [Government Accountability Office Reports](#ok-gao) (Government Publications)
@@ -967,11 +980,12 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikidata](#ok-wikidata)
 - [Yale Open Access Collections](#ok-yale)
 
-### Give credit (15) {#terms-credit}
+### Give credit (16) {#terms-credit}
 
 - [Australian Bureau of Statistics](#ok-abs)
 - [The Carpentries](#ok-carpentries)
 - [Education Counts](#ok-education-counts)
+- [Frontiers](#ok-frontiers)
 - [GOV.UK Research and Statistics](#ok-govuk)
 - [Hansard](#ok-hansard)
 - [House of Commons Library Research Briefings](#ok-commons-library)
@@ -1076,6 +1090,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-escholarship]: https://escholarship.org/
 [s-eu-publications]: https://op.europa.eu/en/web/general-publications/publications
 [s-figshare]: https://figshare.com/
+[s-frontiers]: https://www.frontiersin.org/journals
 [s-fws-library]: https://www.fws.gov/library
 [s-gao]: https://www.gao.gov/
 [s-getty]: https://www.getty.edu/art/collection/
@@ -1140,6 +1155,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-education-counts]: https://www.educationcounts.govt.nz/site-info/privacy
 [t-eu-publications]: https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
 [t-figshare]: https://help.figshare.com/article/copyright-and-license-policy
+[t-frontiers]: https://www.frontiersin.org/about/open-access
 [t-fws-library]: https://fws.gov/library/collections/fws-behind-lens
 [t-gao]: https://www.gao.gov/copyright
 [t-getty]: https://www.getty.edu/projects/open-content-program/
