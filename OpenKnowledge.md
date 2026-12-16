@@ -1,10 +1,10 @@
 ---
 title: "Open Knowledge"
-subtitle: "A Directory of 104 Collections of English Knowledge That Anyone May Download, Reuse and Share"
+subtitle: "A Directory of 106 Collections of English Knowledge That Anyone May Download, Reuse and Share"
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, images and video, cataloged in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.17.0"
+version: "v1.18.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,38 +16,40 @@ keywords:
   - Creative Commons
 ---
 
-Version 1.17.0, December 2026
+Version 1.18.0, December 2026
 
 ## Introduction {#introduction}
 
-Open Knowledge is a directory of 104 large collections, from around the world, where you can find writing, pictures, recordings, films and data, cataloged in English, to download, use, change and share, for any purpose, even to sell. Some collections are open in full; for the others, the entry says which items to choose. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms.
+Open Knowledge is a directory of 106 large collections for intellectual quests: learning, research and understanding the world. From around the world, they hold writing, pictures, recordings, films and data that you can search or browse in English, then download, use, change and share, for any purpose, even to sell. Some collections are open in full; for the others, the entry says which items to choose. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms. The catalogs describe their items in English; the works themselves may be in other languages.
 
 Open is more than free. Much of what is free on the web is free only to read: you may not copy it into a book you sell, read it aloud for a podcast, or adapt it for a class. The collections here are open in the sense of the [Open Definition][open-definition], which says knowledge is open when anyone is free to access, use, modify and share it. A license that asks for credit or share-alike still meets that test. One that forbids commercial use or changes does not.
 
 A collection is included when all of the following are true:
 
-- It is a large, cataloged collection in English: many items, each listed in English with details such as title, author, date, place or subject, so you can search or browse them. The items may be text, pictures, sound, video or data, from any country. A single book, or a website of a few guides, does not count.
-- Each picture, recording or film is described in words, by a title, caption or description, so you can know what it holds before you open it. A few collections also give alt text, written for people who cannot see the picture, and their entries say so.
+- It is a large catalog in English: many separately described items, each with its own English record giving details such as title, author, date, place or subject, and a search or index that leads to those records. A record may be a book, article, lesson, dictionary entry, dataset, place or media file, from any country. A site search alone, a single book, or a website of a few guides does not count, and a large portal counts only when you can pick out a substantial open part of it.
+- For pictures, recordings and films, the English record names the subject, so you can know what an item is about before you open it. The detail varies: a title may name a work without saying what it shows or says. Entries mention image descriptions, alt text, captions or transcripts when a collection offers them.
 - It can be downloaded free, with no account needed. Downloading may mean a packaged file, such as an EPUB, PDF, MP3, MP4, JPEG or CSV file, or a web page you save yourself.
 - Its material, or a part it clearly marks, is in the public domain or under a license that asks at most for credit and share-alike.
-- It records and passes on human knowledge: books, lessons, reference, research, records, data, maps, and pictures, sound and film of the world. Collections kept mainly for entertainment or for the enjoyment of art are left out, though art history is in, and so is music, unless a collection records knowledge and catalogs it that way. Software projects are left out, though lessons about software are in.
+- It serves an intellectual quest by recording and passing on human knowledge, of literature, history, science, art and other subjects: books, lessons, reference, research, records, data, maps, and pictures, sound and film of the world. Collections kept mainly for entertainment or for the enjoyment of art are left out, though art history is in; so is music, but only where a collection records knowledge and catalogs it that way. Software projects are left out, though cataloged lessons about software are in.
 
-Collections are grouped by kind, under a heading at level 2 for each group. Each collection's title is a heading at level 3 and a link to the collection itself. Under it come a description, then its fields in alphabetical order: Download, Reuse and Size, where a size marked as an estimate is our own rough count. Last comes a link to the collection's own terms of reuse, where they have a page of their own. Each Reuse field begins with one of four phrases, which name the most that the collection's open items ask of you:
+Collections are grouped by kind, under a heading at level 2 for each group. Each collection's title is a heading at level 3 and a link to the collection itself. Under it come a description, then its fields in alphabetical order: Download, Reuse and Size, where a size marked as an estimate is our own rough count. Last comes a link to the collection's own terms of reuse, where they have a page of their own. Each Reuse field begins with one of four phrases, which name the most that the collection's open items ask of you. An entry uses one of the first three when its heading or download steps lead straight to a clearly bounded open set, and the fourth when you must check items one by one:
 
-- **No conditions:** the material is in the public domain, or its owner has given up all rights. Use it any way you like.
+- **No conditions:** the material has no copyright conditions in the United States, because it is in the public domain or its owner has given up all rights. Use it any way you like, though other rights, such as privacy or trademarks, may still apply.
 - **Give credit:** name the creator or source, in the way the collection asks. If you change the material, say so.
-- **Give credit and share alike:** give credit, and if you share something you made from the material, let others reuse your version on the same terms.
-- **Choose the open items:** some items are open and some are not, so take only the items whose label allows reuse.
+- **Give credit and share alike:** give credit, and if you share something you made from the material, such as an edited version or a translation, put it under the same license, or one the original license names as compatible.
+- **Choose the open items:** some items are open and some are not, so check each item's record and take only those whose terms allow both commercial use and changes.
 
 Items often carry a short license label. Here is what the common ones mean:
 
-- **CC0 or Public Domain Mark:** no conditions.
+- **CC0:** the owner has given up all rights, so there are no conditions.
+- **Public Domain Mark:** the collection believes the work is free of known copyright, so there are no conditions; the mark is the collection's judgment, not a grant from an owner.
+- **No known copyright restrictions:** a weaker statement than the Public Domain Mark. Read the institution's own explanation before you reuse the item.
 - **CC BY:** give credit.
 - **CC BY-SA:** give credit and share alike.
-- **NC or ND in a label:** NC means no commercial use, and ND means no changes. Either one makes an item not open, so skip it.
+- **NC or ND in a label:** NC means no commercial use, and ND means you may not share a changed version. Either one makes an item not open, so skip it, and skip items whose notice is unclear, too.
 - **A government license,** such as the United Kingdom's Open Government Licence, usually works like CC BY: it asks only for the credit line it gives.
 
-After the groups come a short list of well-known sources that are free to read but not open, a few steps for reusing what you find, and two appendixes: every collection by title, and every collection by its terms, so you can start with those that ask the least.
+After the groups come well-known sources that are outside the directory, with the reason for each, a few steps for reusing what you find, and two appendixes: every collection by title, and every collection by its terms, so you can start with those that ask the least.
 
 What this directory says about the public domain is true in the United States; check an item's status where you live. To publish an adaptation under terms of your own choosing, start with the collections that ask [nothing](#terms-none) or [only credit](#terms-credit).
 
@@ -57,30 +59,30 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 
 - [Introduction](#introduction)
 - [By the Numbers](#by-the-numbers)
-- [Books and Audiobooks (6)](#cat-books-and-audiobooks)
+- [Books and Audiobooks (7)](#cat-books-and-audiobooks)
 - [Coding and Data Skills (4)](#cat-coding-and-data-skills)
 - [Data and Maps (15)](#cat-data-and-maps)
 - [Encyclopedias and Reference (9)](#cat-encyclopedias-and-reference)
 - [Government Publications (20)](#cat-government-publications)
 - [Historic Places (8)](#cat-historic-places)
-- [Images, Audio and Video (4)](#cat-images-audio-and-video)
+- [Images, Audio and Video (5)](#cat-images-audio-and-video)
 - [Museum and Library Collections (19)](#cat-museum-and-library-collections)
 - [Research Books and Articles (11)](#cat-research-books-and-articles)
 - [Textbooks and Courses (8)](#cat-textbooks-and-courses)
-- [Free to Read, Not Open](#not-open)
+- [Other Sources and Why They Are Outside the Directory](#not-open)
 - [Reusing What You Find](#reusing)
 - [Appendix A: Collections by Title](#appendix-a-collections-by-title)
 - [Appendix B: Collections by Terms](#appendix-b-collections-by-terms)
 
 ## By the Numbers {#by-the-numbers}
 
-- 104 collections in 10 groups.
-- 25 collections ask nothing at all, 21 ask only for credit, and 8 ask for credit and share-alike; in the other 50, you choose the open items.
-- For a project you want to publish under your own terms, start with the 46 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
-- In Museum and Library Collections, 10 of the 19 collections mix open and closed licenses, so choosing matters most there: read each item's own license before you reuse it.
+- 106 collections in 10 groups.
+- 25 collections ask nothing at all, 22 ask only for credit, and 8 ask for credit and share-alike; in the other 51, you choose the open items.
+- For a project you want to publish under your own terms, start with the 47 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
+- Museum and Library Collections has the most mixed collections, 10 of 19, and Textbooks and Courses the highest share of them, 7 of 8. In both, read each item's own license before you reuse it.
 - 7 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikimedia Commons, Wikipedia, Wikisource, Wikivoyage and Wiktionary.
 
-## Books and Audiobooks (6) {#cat-books-and-audiobooks}
+## Books and Audiobooks (7) {#cat-books-and-audiobooks}
 
 Whole books, most of them old enough to be in the public domain in the United States, as text and as recordings.
 
@@ -94,7 +96,7 @@ Typed, searchable texts of English books printed from 1473 to 1700, from the fir
 
 **Size:** About 53,800 texts (two phases of 25,363 and 28,462)
 
-[Terms of reuse][t-eebo-tcp]
+[Terms of reuse for Early English Books Online Text Creation Partnership][t-eebo-tcp]
 
 ### [Internet Archive Texts][s-internet-archive] {#ok-internet-archive}
 
@@ -106,7 +108,19 @@ A digital library of scanned books and documents from libraries around the world
 
 **Size:** 56 million texts, 8.4 million of them books it scanned (2025)
 
-[Terms of reuse][t-internet-archive]
+[Terms of reuse for Internet Archive Texts][t-internet-archive]
+
+### [Library of Congress Selected Digitized Books][s-loc-selected-books] {#ok-loc-selected-books}
+
+A growing collection of books and other printed works from the Library of Congress's general collections that it can make openly available, most published in the United States and in English.
+
+**Download:** Open a book and choose a download from its list of formats. For many books at once, the Library's data package gives their text and metadata as files.
+
+**Reuse:** No conditions. The Library states that the books in this collection are in the public domain and free to use and reuse; it asks for the credit line Library of Congress.
+
+**Size:** More than 118,000 books (August 2022), and still growing
+
+[Terms of reuse for Library of Congress Selected Digitized Books][t-loc-selected-books]
 
 ### [LibriVox][s-librivox] {#ok-librivox}
 
@@ -118,11 +132,11 @@ Volunteers read public domain books aloud: novels, history, science, poetry and 
 
 **Size:** More than 20,000 audiobooks (December 2024)
 
-[Terms of reuse][t-librivox]
+[Terms of reuse for LibriVox][t-librivox]
 
 ### [Project Gutenberg][s-project-gutenberg] {#ok-project-gutenberg}
 
-The oldest digital library, with tens of thousands of classic books typed in by volunteers. Its bookshelves group them by subject, from science and travel to history and literature.
+The oldest digital library, with tens of thousands of classic books typed in by volunteers. Its bookshelves group them by subject, from science and travel to history and literature. []{#ok-world-factbook}For the world as it was, search it for CIA World Factbook: its yearly editions from 1990 to 2010 are here, such as [the 2010 edition][x-factbook-2010], so check each one's year.
 
 **Download:** Choose EPUB, Kindle, plain text or a web page for each book.
 
@@ -130,7 +144,7 @@ The oldest digital library, with tens of thousands of classic books typed in by 
 
 **Size:** 79,824 free ebooks (December 2026)
 
-[Terms of reuse][t-project-gutenberg]
+[Terms of reuse for Project Gutenberg][t-project-gutenberg]
 
 ### [Standard Ebooks][s-standard-ebooks] {#ok-standard-ebooks}
 
@@ -142,19 +156,19 @@ Classic books from the public domain, carefully proofread and formatted, with cl
 
 **Size:** About 1,500 ebooks (December 2026)
 
-[Terms of reuse][t-standard-ebooks]
+[Terms of reuse for Standard Ebooks][t-standard-ebooks]
 
 ### [Wikisource][s-wikisource] {#ok-wikisource}
 
 A library of source texts typed and checked by volunteers: books, speeches, laws, letters and historical documents. It is where Wikipedia's editors keep the original words they write about.
 
-**Download:** Each work can be downloaded as an EPUB or a PDF from its page.
+**Download:** Look for the EPUB or PDF export on a work's page, and check that it holds every chapter, since some transcriptions are unfinished.
 
 **Reuse:** Give credit and share alike for what its volunteers wrote themselves, such as their own translations, which are under a license that asks for both. Most texts are old enough to be in the public domain and ask nothing at all.
 
 **Size:** More than 1.1 million pages (June 2026)
 
-[Terms of reuse][t-wikisource]
+[Terms of reuse for Wikisource][t-wikisource]
 
 ## Coding and Data Skills (4) {#cat-coding-and-data-skills}
 
@@ -164,13 +178,13 @@ Lessons that teach programming, the web, accessibility and working with data, wr
 
 Hands-on lessons that teach researchers the command line, Git, Python, R, SQL and spreadsheets. Library Carpentry applies the same skills to catalogs and records.
 
-**Download:** Each lesson is a website you can save page by page, with practice files to download. Its source is also on GitHub, where Download ZIP gets the whole lesson as Markdown files.
+**Download:** Read each lesson on its website and save the pages you need, with its practice files. Where a lesson links its source repository, Download ZIP gets the source files; some lessons need a build step to make the website again.
 
 **Reuse:** Give credit. The lessons, including the community lessons, ask only for credit; check a lesson's own license page for the data sets it uses.
 
 **Size:** About 43 lessons in four programs, plus more than 100 community lessons in The Carpentries Incubator (December 2026)
 
-[Terms of reuse][t-carpentries]
+[Terms of reuse for The Carpentries][t-carpentries]
 
 ### [MDN Web Docs][s-mdn] {#ok-mdn}
 
@@ -182,7 +196,7 @@ Mozilla's guides and references for building web pages: HTML, CSS, JavaScript an
 
 **Size:** About 14,000 pages in English (2026)
 
-[Terms of reuse][t-mdn]
+[Terms of reuse for MDN Web Docs][t-mdn]
 
 ### [Microsoft Learn Documentation][s-microsoft-learn] {#ok-microsoft-learn}
 
@@ -194,7 +208,7 @@ Microsoft's documentation for Windows, Office, Microsoft 365, Azure, .NET, Visua
 
 **Size:** More than 800 public documentation repositories (2025)
 
-[Terms of reuse][t-microsoft-learn]
+[Terms of reuse for Microsoft Learn Documentation][t-microsoft-learn]
 
 ### [Programming Historian][s-programming-historian] {#ok-programming-historian}
 
@@ -206,7 +220,7 @@ Step-by-step tutorials that teach people in the humanities to work with digital 
 
 **Size:** 119 lessons in English, with more in Spanish, French and Portuguese (December 2026)
 
-[Terms of reuse][t-programming-historian]
+[Terms of reuse for Programming Historian][t-programming-historian]
 
 ## Data and Maps (15) {#cat-data-and-maps}
 
@@ -222,7 +236,7 @@ Real collision data from the Large Hadron Collider's experiments, with guides, w
 
 **Size:** More than 5 petabytes of data in several thousand records
 
-[Terms of reuse][t-cern-open-data]
+[Terms of reuse for CERN Open Data Portal][t-cern-open-data]
 
 ### [Data.gov][s-data-gov] {#ok-data-gov}
 
@@ -230,7 +244,7 @@ The United States government's catalog of open data: datasets from federal agenc
 
 **Download:** Search the catalog, open a dataset and download its files, often CSV spreadsheets, or follow its link to the agency's own page.
 
-**Reuse:** Choose the open items. Data made by federal agencies is in the public domain in the United States; data from states, cities and other publishers carries their own terms, which each listing shows.
+**Reuse:** Choose the open items. Check each listing's publishing agency, source and rights notice: data made by federal employees as part of their work is generally in the public domain in the United States, but being hosted by a federal site does not make it so, and data from states, cities and other publishers carries their own terms.
 
 **Size:** 556,342 datasets (August 2026)
 
@@ -254,7 +268,7 @@ Ireland's national open data portal, with datasets from government departments, 
 
 **Size:** More than 21,500 datasets from about 140 publishers
 
-[Terms of reuse][t-data-gov-ie]
+[Terms of reuse for data.gov.ie][t-data-gov-ie]
 
 ### [data.gov.uk][s-data-gov-uk] {#ok-data-gov-uk}
 
@@ -266,7 +280,7 @@ The United Kingdom's catalog of open data from central government, local council
 
 **Size:** More than 47,000 datasets (2023)
 
-[Terms of reuse][t-data-gov-uk]
+[Terms of reuse for data.gov.uk][t-data-gov-uk]
 
 ### [data.govt.nz][s-data-govt-nz] {#ok-data-govt-nz}
 
@@ -278,18 +292,6 @@ New Zealand's all-of-government catalog of open data, released by central and lo
 
 **Size:** About 31,800 datasets from 193 organizations (estimate)
 
-### [Dryad][s-dryad] {#ok-dryad}
-
-A nonprofit repository of research data from every field, each dataset checked by its curators and described with a README, and most linked to the article it supports.
-
-**Download:** Search, open a dataset and download its files.
-
-**Reuse:** No conditions. Dryad publishes every dataset under CC0.
-
-**Size:** More than 50,000 datasets (estimate)
-
-[Terms of reuse][t-dryad]
-
 ### [FAOSTAT][s-faostat] {#ok-faostat}
 
 The Food and Agriculture Organization's statistics on food, farming, fishing, forests, land and nutrition for every country, from 1961 on.
@@ -300,7 +302,19 @@ The Food and Agriculture Organization's statistics on food, farming, fishing, fo
 
 **Size:** About 20,000 indicators for more than 245 countries and territories
 
-[Terms of reuse][t-faostat]
+[Terms of reuse for FAOSTAT][t-faostat]
+
+### [GeoNames][s-geonames] {#ok-geonames}
+
+A worldwide index of places, with each place's names in many languages, its coordinates, the kind of feature it is, and the country and region it lies in. Its files are plain text, so no map is needed.
+
+**Download:** Download a country's file, or allCountries.zip for the world, from its [export directory][x-geonames-dump], and open the tab-separated UTF-8 text inside.
+
+**Reuse:** Give credit. The data is under CC BY 4.0, which allows commercial use; credit GeoNames, with a link, and say what you changed.
+
+**Size:** Over 12 million places, with over 25 million names (2026)
+
+[Terms of reuse for GeoNames][t-geonames]
 
 ### [Humanitarian Data Exchange][s-hdx] {#ok-hdx}
 
@@ -312,7 +326,7 @@ The United Nations' open platform for data about crises and the places they affe
 
 **Size:** About 20,000 datasets (2025)
 
-[Terms of reuse][t-hdx]
+[Terms of reuse for Humanitarian Data Exchange][t-hdx]
 
 ### [Natural Earth][s-natural-earth] {#ok-natural-earth}
 
@@ -324,7 +338,7 @@ World map data made by volunteer cartographers: countries, states and provinces,
 
 **Size:** Dozens of map themes at three scales (estimate)
 
-[Terms of reuse][t-natural-earth]
+[Terms of reuse for Natural Earth][t-natural-earth]
 
 ### [Open Government Data Platform India][s-data-gov-in] {#ok-data-gov-in}
 
@@ -336,7 +350,7 @@ Data published by the ministries, departments and agencies of the Government of 
 
 **Size:** More than 230,000 data sets (July 2026)
 
-[Terms of reuse][t-data-gov-in]
+[Terms of reuse for Open Government Data Platform India][t-data-gov-in]
 
 ### [Open Government Portal (Canada)][s-open-canada] {#ok-open-canada}
 
@@ -354,17 +368,17 @@ An independent catalog of open data about African countries, kept by the nonprof
 
 **Download:** Search or browse by country, open a dataset and download its files.
 
-**Reuse:** Choose the open items. Unless a dataset says otherwise, its data is offered on open government license terms; each dataset shows its own, so check it.
+**Reuse:** Choose the open items. Take datasets with a stated license that allows commercial use and changes, and skip those marked License not specified unless the original publisher gives clear permission.
 
 **Size:** More than 2,200 datasets (2016)
 
 ### [OpenStreetMap][s-openstreetmap] {#ok-openstreetmap}
 
-The free map of the world, drawn by volunteers: roads, paths, buildings, shops, bus stops and much more, each with tags that name and describe it. Many apps for blind travelers read their maps from it.
+The free map of the world, drawn by volunteers: roads, paths, buildings, shops, bus stops and much more, whose features can carry names and other descriptive tags. Many apps for blind travelers read their maps from it.
 
 **Download:** Use the map's Export tab for a small area; whole countries come as extract files that mapping programs read.
 
-**Reuse:** Give credit and share alike. The data is under the Open Database License: credit OpenStreetMap contributors, and if you share a changed copy of the data, share it on the same terms.
+**Reuse:** Give credit and share alike. The data is under the Open Database License: credit OpenStreetMap contributors, and if you share a changed copy of the database, share it on the same terms. A map or picture you make from the data needs only the credit.
 
 **Size:** More than 10.5 billion map points from 2.25 million contributors (2026)
 
@@ -378,7 +392,7 @@ The World Bank's development data for every country: time series such as the Wor
 
 **Size:** 7,384 datasets (December 2026)
 
-[Terms of reuse][t-world-bank-data]
+[Terms of reuse for World Bank Data Catalog][t-world-bank-data]
 
 ## Encyclopedias and Reference (9) {#cat-encyclopedias-and-reference}
 
@@ -394,7 +408,19 @@ Book-length studies of foreign countries by the Library of Congress's Federal Re
 
 **Size:** 82 books, plus nearly fifty Country Profiles
 
-[Terms of reuse][t-country-studies]
+[Terms of reuse for Library of Congress Country Studies][t-country-studies]
+
+### [MedlinePlus Genetics][s-medlineplus-genetics] {#ok-medlineplus-genetics}
+
+The National Library of Medicine's plain-language summaries of genetic conditions, genes and chromosomes, with Help Me Understand Genetics, a handbook that runs from the basics of DNA to precision medicine.
+
+**Download:** Browse by condition, gene or chromosome and save a page. Every summary is also in one XML file, and each page in XML or JSON, as its [data files page][x-genetics-data] explains.
+
+**Reuse:** No conditions. The summaries on its condition, gene and chromosome pages, and the handbook, are in the public domain; pictures and linked pages from others may not be.
+
+**Size:** More than 1,300 genetic conditions and 1,400 genes (estimate)
+
+[Terms of reuse for MedlinePlus Genetics][t-medlineplus-genetics]
 
 ### [NCI Dictionary of Cancer Terms][s-nci-dictionary] {#ok-nci-dictionary}
 
@@ -406,7 +432,7 @@ The National Cancer Institute's plain-language definitions of more than 9,400 te
 
 **Size:** More than 9,400 terms (December 2026)
 
-[Terms of reuse][t-nci-dictionary]
+[Terms of reuse for NCI Dictionary of Cancer Terms][t-nci-dictionary]
 
 ### [Open English WordNet][s-open-english-wordnet] {#ok-open-english-wordnet}
 
@@ -418,19 +444,19 @@ A dictionary of English organized by meaning: words are grouped into sets of syn
 
 **Size:** About 120,000 meanings and 161,000 words (2022 edition)
 
-[Terms of reuse][t-open-english-wordnet]
+[Terms of reuse for Open English WordNet][t-open-english-wordnet]
 
 ### [Our World in Data][s-our-world-in-data] {#ok-our-world-in-data}
 
 Articles and charts on how the world is changing: health, poverty, energy, education and population. Each article explains what the numbers show and where they came from.
 
-**Download:** Save an article as a web page. Each chart offers its data as a CSV file.
+**Download:** Save an article as a web page. Where a chart offers Download, it gives the data as a CSV file; check the original provider's terms before you reuse those data.
 
 **Reuse:** Give credit. Its own charts, articles and data ask only for credit; data from other providers, such as the World Bank, keep their providers' terms.
 
 **Size:** More than 14,000 charts on more than 120 topics (2026)
 
-[Terms of reuse][t-our-world-in-data]
+[Terms of reuse for Our World in Data][t-our-world-in-data]
 
 ### [Wikidata][s-wikidata] {#ok-wikidata}
 
@@ -442,7 +468,7 @@ Facts about people, places, books, events and much more, stored as data that a p
 
 **Size:** More than 118 million items (January 2026)
 
-[Terms of reuse][t-wikidata]
+[Terms of reuse for Wikidata][t-wikidata]
 
 ### [Wikipedia][s-wikipedia] {#ok-wikipedia}
 
@@ -454,7 +480,7 @@ The free encyclopedia that anyone can edit, and the largest ever written in Engl
 
 **Size:** More than 7.1 million articles (2026)
 
-[Terms of reuse][t-wikipedia]
+[Terms of reuse for Wikipedia][t-wikipedia]
 
 ### [Wikivoyage][s-wikivoyage] {#ok-wikivoyage}
 
@@ -466,7 +492,7 @@ A travel guide written by volunteers: how to get to and around cities and region
 
 **Size:** About 34,000 articles in English (2026)
 
-[Terms of reuse][t-wikivoyage]
+[Terms of reuse for Wikivoyage][t-wikivoyage]
 
 ### [Wiktionary][s-wiktionary] {#ok-wiktionary}
 
@@ -478,19 +504,7 @@ A dictionary of words in many languages, all explained in English, with meanings
 
 **Size:** More than 10 million entries (May 2026)
 
-[Terms of reuse][t-wiktionary]
-
-### [The World Factbook, Past Editions][s-world-factbook] {#ok-world-factbook}
-
-The CIA's yearly almanac of the world's countries and territories, giving the same facts for each: geography, people, government, economy, energy, communications, transportation and the military. The CIA stopped publishing it on 4 February 2026 and took down its website, so these older editions are the open copies that remain.
-
-**Download:** Project Gutenberg holds editions from 1990 to 2010; open one and choose EPUB, Kindle, plain text or a web page, and search Project Gutenberg for CIA World Factbook to list them all. Each edition is one very long book, so a web page with headings is easiest to move through.
-
-**Reuse:** No conditions. As a work of the United States government, the Factbook is in the public domain; remove Project Gutenberg's name and license notes if you reuse or sell an edition on its own.
-
-**Size:** About 20 editions, 1990 to 2010, each covering about 250 countries and territories
-
-[Terms of reuse][t-world-factbook]
+[Terms of reuse for Wiktionary][t-wiktionary]
 
 ## Government Publications (20) {#cat-government-publications}
 
@@ -506,7 +520,7 @@ Australia's national statistics: the census, population, jobs, prices, health, h
 
 **Size:** Thousands of releases with data tables (estimate)
 
-[Terms of reuse][t-abs]
+[Terms of reuse for Australian Bureau of Statistics][t-abs]
 
 ### [Australian Productivity Commission][s-pc-gov-au] {#ok-pc-gov-au}
 
@@ -518,7 +532,7 @@ The Australian Government's independent research and advisory body, whose inquir
 
 **Size:** Hundreds of inquiry and research reports since 1998 (estimate)
 
-[Terms of reuse][t-pc-gov-au]
+[Terms of reuse for Australian Productivity Commission][t-pc-gov-au]
 
 ### [CDC Stacks][s-cdc-stacks] {#ok-cdc-stacks}
 
@@ -526,11 +540,11 @@ The digital archive of the Centers for Disease Control and Prevention: its repor
 
 **Download:** Open a document and download its PDF or other file from the record.
 
-**Reuse:** Choose the open items. What was created by or for the United States government is in the public domain and may be freely copied, with credit to CDC requested; each record shows its rights, and peer-reviewed articles stay under their own licenses.
+**Reuse:** Choose the open items. Works made by federal employees as part of their jobs are generally in the public domain in the United States, and CDC asks for credit; material credited to others, contractor work and outside articles keep their own terms, which each record shows.
 
 **Size:** Tens of thousands of documents (estimate)
 
-[Terms of reuse][t-cdc-stacks]
+[Terms of reuse for CDC Stacks][t-cdc-stacks]
 
 ### [Congressional Research Service Reports][s-crs-reports] {#ok-crs-reports}
 
@@ -552,7 +566,7 @@ New Zealand's Ministry of Education publishes its research and statistics here, 
 
 **Size:** Hundreds of publications (estimate)
 
-[Terms of reuse][t-education-counts]
+[Terms of reuse for Education Counts][t-education-counts]
 
 ### [EU Publications][s-eu-publications] {#ok-eu-publications}
 
@@ -564,7 +578,7 @@ Reports, studies, statistics and guides from the institutions, agencies and bodi
 
 **Size:** Tens of thousands of publications in English (estimate)
 
-[Terms of reuse][t-eu-publications]
+[Terms of reuse for EU Publications][t-eu-publications]
 
 ### [GOV.UK Research and Statistics][s-govuk] {#ok-govuk}
 
@@ -576,7 +590,7 @@ Studies, statistics and reports from United Kingdom government departments, sear
 
 **Size:** More than 100,000 publications (December 2026)
 
-[Terms of reuse][t-govuk]
+[Terms of reuse for GOV.UK Research and Statistics][t-govuk]
 
 ### [Government Accountability Office Reports][s-gao] {#ok-gao}
 
@@ -588,7 +602,7 @@ Reports by Congress's auditors on how federal programs work, where the money goe
 
 **Size:** Reports and testimonies back to 1979, tens of thousands in all (estimate)
 
-[Terms of reuse][t-gao]
+[Terms of reuse for Government Accountability Office Reports][t-gao]
 
 ### [GovInfo][s-govinfo] {#ok-govinfo}
 
@@ -600,7 +614,7 @@ The official home of federal publications from all three branches of government:
 
 **Size:** More than 2 million documents and parts of documents (estimate from GPO's count)
 
-[Terms of reuse][t-govinfo]
+[Terms of reuse for GovInfo][t-govinfo]
 
 ### [Hansard][s-hansard] {#ok-hansard}
 
@@ -612,7 +626,7 @@ The edited record of what members of the United Kingdom Parliament said in debat
 
 **Size:** More than 200 years of debates
 
-[Terms of reuse][t-hansard]
+[Terms of reuse for Hansard][t-hansard]
 
 ### [House of Commons Library Research Briefings][s-commons-library] {#ok-commons-library}
 
@@ -624,7 +638,7 @@ Briefings written for members of the United Kingdom Parliament that explain bill
 
 **Size:** About 6,000 briefings (estimate from its listing, December 2026)
 
-[Terms of reuse][t-commons-library]
+[Terms of reuse for House of Commons Library Research Briefings][t-commons-library]
 
 ### [Institute of Education Sciences][s-ies] {#ok-ies}
 
@@ -636,7 +650,7 @@ The research and statistics arm of the Department of Education: the National Cen
 
 **Size:** Thousands of reports and data tables (estimate)
 
-[Terms of reuse][t-ies]
+[Terms of reuse for Institute of Education Sciences][t-ies]
 
 ### [National Park Service Publications][s-nps] {#ok-nps}
 
@@ -648,7 +662,7 @@ Thousands of reports and books by the National Park Service on the parks and the
 
 **Size:** Thousands of reports and books (estimate)
 
-[Terms of reuse][t-nps]
+[Terms of reuse for National Park Service Publications][t-nps]
 
 ### [NIST Technical Series Publications][s-nist] {#ok-nist}
 
@@ -660,7 +674,7 @@ Reports, guides and handbooks from the National Institute of Standards and Techn
 
 **Size:** More than 18,000 reports since 1901
 
-[Terms of reuse][t-nist]
+[Terms of reuse for NIST Technical Series Publications][t-nist]
 
 ### [OECD Publications][s-oecd] {#ok-oecd}
 
@@ -668,11 +682,11 @@ Reports, working papers and statistics from the Organisation for Economic Co-ope
 
 **Download:** Open a publication and download its PDF, or read it as web pages.
 
-**Reuse:** Choose the open items. Written content published since 1 July 2024 usually asks only for credit; earlier content is under OECD's own terms, which are similar but not the same, so check the copyright page of what you reuse.
+**Reuse:** Choose the open items. Written content published since 1 July 2024 usually asks only for credit; for earlier content, check the book's copyright page for explicit permission to adapt and share it commercially.
 
 **Size:** More than 16,000 ebooks and 9,000 working papers
 
-[Terms of reuse][t-oecd]
+[Terms of reuse for OECD Publications][t-oecd]
 
 ### [Statistics Canada][s-statcan] {#ok-statcan}
 
@@ -684,7 +698,7 @@ Canada's national statistics, in English and French: the census, population, job
 
 **Size:** Thousands of articles and data tables (estimate)
 
-[Terms of reuse][t-statcan]
+[Terms of reuse for Statistics Canada][t-statcan]
 
 ### [Stats NZ][s-stats-nz] {#ok-stats-nz}
 
@@ -696,7 +710,7 @@ New Zealand's national statistics, Tatauranga Aotearoa: the census, population, 
 
 **Size:** Thousands of releases and data sets (estimate)
 
-[Terms of reuse][t-stats-nz]
+[Terms of reuse for Stats NZ][t-stats-nz]
 
 ### [UNESCO Open Access Repository][s-unesco] {#ok-unesco}
 
@@ -708,7 +722,7 @@ Reports, books and research from UNESCO, the United Nations' agency for educatio
 
 **Size:** More than 350,000 documents from 1945 on, in English and other languages
 
-[Terms of reuse][t-unesco]
+[Terms of reuse for UNESCO Open Access Repository][t-unesco]
 
 ### [USGS Publications Warehouse][s-usgs] {#ok-usgs}
 
@@ -720,7 +734,7 @@ Reports by the U.S. Geological Survey's scientists on earthquakes, water, minera
 
 **Size:** More than 180,000 publications (December 2026)
 
-[Terms of reuse][t-usgs]
+[Terms of reuse for USGS Publications Warehouse][t-usgs]
 
 ### [World Bank Open Knowledge Repository][s-world-bank] {#ok-world-bank}
 
@@ -732,7 +746,7 @@ The World Bank's books, reports, working papers and data on development: poverty
 
 **Size:** More than 39,000 publications (2025)
 
-[Terms of reuse][t-world-bank]
+[Terms of reuse for World Bank Open Knowledge Repository][t-world-bank]
 
 ## Historic Places (8) {#cat-historic-places}
 
@@ -748,7 +762,7 @@ Australia's record of natural, historic and Indigenous places, from World and Na
 
 **Size:** More than 20,000 places
 
-[Terms of reuse][t-australian-heritage]
+[Terms of reuse for Australian Heritage Database][t-australian-heritage]
 
 ### [Cadw Historic Assets of Wales][s-cadw] {#ok-cadw}
 
@@ -760,7 +774,7 @@ Cof Cymru, the record of the listed buildings, scheduled monuments, parks and ga
 
 **Size:** About 30,000 listed buildings, plus scheduled monuments and other sites
 
-[Terms of reuse][t-cadw]
+[Terms of reuse for Cadw Historic Assets of Wales][t-cadw]
 
 ### [Historic American Buildings Survey, Engineering Record and Landscapes Survey][s-habs] {#ok-habs}
 
@@ -768,11 +782,11 @@ The National Park Service's survey of American places since 1933: measured drawi
 
 **Download:** Search or browse by place or subject, open a survey, and download its data pages, drawings or photographs.
 
-**Reuse:** No conditions. Material created for the surveys is in the public domain.
+**Reuse:** No conditions. The original measured drawings and most photographs and data pages are in the public domain in the United States; check the credit lines on historical material that others supplied.
 
 **Size:** 46,361 sites (September 2025), with about 450,000 drawings, photographs and written histories
 
-[Terms of reuse][t-habs]
+[Terms of reuse for Historic American Buildings Survey, Engineering Record and Landscapes Survey][t-habs]
 
 ### [Historic Environment Scotland Designations][s-hes] {#ok-hes}
 
@@ -784,7 +798,7 @@ Scotland's records of listed buildings, scheduled monuments, gardens, battlefiel
 
 **Size:** More than 47,000 listed buildings, plus monuments and other designations
 
-[Terms of reuse][t-hes]
+[Terms of reuse for Historic Environment Scotland Designations][t-hes]
 
 ### [National Heritage List for England][s-nhle] {#ok-nhle}
 
@@ -796,7 +810,7 @@ The official register of England's protected places: listed buildings, scheduled
 
 **Size:** More than 378,000 listed building entries, plus monuments, parks, gardens and battlefields
 
-[Terms of reuse][t-nhle]
+[Terms of reuse for National Heritage List for England][t-nhle]
 
 ### [National Inventory of Architectural Heritage][s-niah] {#ok-niah}
 
@@ -808,7 +822,7 @@ Ireland's survey of its buildings and structures since 1700, county by county, f
 
 **Size:** More than 50,000 records (2022)
 
-[Terms of reuse][t-niah]
+[Terms of reuse for National Inventory of Architectural Heritage][t-niah]
 
 ### [National Register of Historic Places][s-nrhp] {#ok-nrhp}
 
@@ -816,11 +830,11 @@ The United States' official list of buildings, districts, sites and objects wort
 
 **Download:** Find a property in the National Register's spreadsheet, then download its nomination file from the National Archives Catalog or NPGallery.
 
-**Reuse:** Choose the open items. The nominations are public records kept by the National Archives; check each record's Use Restriction Status in its catalog, since some include photos or maps by others.
+**Reuse:** Choose the open items. The nominations are public records kept by the National Archives; check each record's Use Restriction Status in its catalog, since some include photos or maps by others. Being free to read a nomination does not by itself give the right to reuse it commercially.
 
 **Size:** More than 90,000 listed properties; records for more than 88,000 listings are online
 
-[Terms of reuse][t-nrhp]
+[Terms of reuse for National Register of Historic Places][t-nrhp]
 
 ### [UNESCO World Heritage List][s-world-heritage] {#ok-world-heritage}
 
@@ -832,11 +846,11 @@ The places of outstanding value to all humanity, from ancient cities to national
 
 **Size:** 1,273 sites in 173 countries (July 2026)
 
-[Terms of reuse][t-world-heritage]
+[Terms of reuse for UNESCO World Heritage List][t-world-heritage]
 
-## Images, Audio and Video (4) {#cat-images-audio-and-video}
+## Images, Audio and Video (5) {#cat-images-audio-and-video}
 
-Photographs, diagrams, sound recordings and films in large cataloged collections, each item described in words by its title, caption or description, so you can find it and know what it holds before you open it.
+Photographs, diagrams, sound recordings and films in large cataloged collections, each item with an English record of what it shows or says; the detail varies, so read the record before you open the file.
 
 ### [Flickr Commons][s-flickr-commons] {#ok-flickr-commons}
 
@@ -844,11 +858,23 @@ Historical photographs shared by more than 100 libraries, archives and museums a
 
 **Download:** Open a photo and download it in the size you want.
 
-**Reuse:** Choose the open items. Members share photos with no known copyright restrictions, which is a statement rather than a license: each institution explains it on its own page, so read that before you reuse a photo, and credit the institution.
+**Reuse:** Choose the open items. Members mark photos no known copyright restrictions, which is a statement rather than a license. Start with the contributing institution's rights statement, choose a photo only when that statement or the source record shows it is in the public domain or under a qualifying license, and credit the institution.
 
 **Size:** About 1.8 million photos (2024)
 
-[Terms of reuse][t-flickr-commons]
+[Terms of reuse for Flickr Commons][t-flickr-commons]
+
+### [Library of Congress National Screening Room][s-national-screening-room] {#ok-national-screening-room}
+
+Films from the Library of Congress's moving image collections, from the 1890s to the 1990s: newsreels, nonfiction and educational films, home movies and early cinema, each with a catalog record describing it.
+
+**Download:** Search or browse, open a film and choose a download, usually an MP4 file or a larger MOV file. Films still under copyright can only be watched.
+
+**Reuse:** Choose the open items. Most films are believed to be in the public domain and can be downloaded; read each film's rights advisory, and skip any that is under copyright or offered only to stream.
+
+**Size:** More than 900 nonfiction films among its titles (estimate)
+
+[Terms of reuse for Library of Congress National Screening Room][t-national-screening-room]
 
 ### [NASA Image and Video Library][s-nasa-images] {#ok-nasa-images}
 
@@ -860,7 +886,7 @@ NASA's photographs, videos and audio of space flight, the planets, the Earth and
 
 **Size:** More than 100,000 images, videos and audio files (estimate)
 
-[Terms of reuse][t-nasa-images]
+[Terms of reuse for NASA Image and Video Library][t-nasa-images]
 
 ### [Prelinger Archives][s-prelinger] {#ok-prelinger}
 
@@ -868,11 +894,11 @@ Educational, industrial, advertising and amateur films of twentieth-century Amer
 
 **Download:** Open a film and use Download Options for an MP4 file.
 
-**Reuse:** Choose the open items. The films offered here are marked public domain for unrestricted reuse; check each item's page for its mark before you reuse it.
+**Reuse:** Choose the open items. Use films whose own records mark them public domain or give them a qualifying open license.
 
 **Size:** About 9,700 films (estimate)
 
-[Terms of reuse][t-prelinger]
+[Terms of reuse for Prelinger Archives][t-prelinger]
 
 ### [Wikimedia Commons][s-wikimedia-commons] {#ok-wikimedia-commons}
 
@@ -880,7 +906,7 @@ The media library behind Wikipedia: photographs, diagrams, maps, scanned documen
 
 **Download:** Open a file's page and choose Download, in the size you want.
 
-**Reuse:** Give credit and share alike. Every file is in the public domain or under a free license; many ask only for credit and some for share-alike, and each file's page shows its license and the credit to give.
+**Reuse:** Give credit and share alike. Every file is in the public domain or under a free license, and this names the most the usual ones ask. To begin, choose files marked public domain, CC0, CC BY or CC BY-SA; other free licenses may ask for more steps. Each file's page shows its license and the credit to give.
 
 **Size:** More than 150 million files (November 2026)
 
@@ -898,7 +924,7 @@ Images and records of artworks from one of the largest art museums in the United
 
 **Size:** More than 50,000 images (December 2026)
 
-[Terms of reuse][t-art-institute-chicago]
+[Terms of reuse for Art Institute of Chicago Open Access][t-art-institute-chicago]
 
 ### [Auckland Museum Collections Online][s-auckland-museum] {#ok-auckland-museum}
 
@@ -920,7 +946,7 @@ The world's largest open access library of writing about life on Earth: centurie
 
 **Size:** More than 63 million pages in hundreds of thousands of volumes
 
-[Terms of reuse][t-bhl]
+[Terms of reuse for Biodiversity Heritage Library][t-bhl]
 
 ### [Chronicling America][s-chronicling-america] {#ok-chronicling-america}
 
@@ -932,7 +958,7 @@ Historic American newspapers, page by page and searchable word by word, from eve
 
 **Size:** More than 23.7 million pages (April 2026)
 
-[Terms of reuse][t-chronicling-america]
+[Terms of reuse for Chronicling America][t-chronicling-america]
 
 ### [Cleveland Museum of Art Open Access][s-cleveland-museum] {#ok-cleveland-museum}
 
@@ -954,7 +980,7 @@ One search across the digital collections of hundreds of American libraries, arc
 
 **Size:** More than 22 million items (2018)
 
-[Terms of reuse][t-dpla]
+[Terms of reuse for Digital Public Library of America][t-dpla]
 
 ### [DigitalNZ][s-digitalnz] {#ok-digitalnz}
 
@@ -962,11 +988,11 @@ One search across New Zealand's libraries, museums, archives, government and med
 
 **Download:** Search, filter by Usage, and follow an item to its source to download it.
 
-**Reuse:** Choose the open items. Filter by Use commercially to find items that may be reused, even commercially, without further permission, then check the item's own terms at its source.
+**Reuse:** Choose the open items. Filter by Use commercially to find items that may be reused, even commercially, without further permission, then check at its source that the item's terms also allow sharing a changed version.
 
 **Size:** More than 30 million items
 
-[Terms of reuse][t-digitalnz]
+[Terms of reuse for DigitalNZ][t-digitalnz]
 
 ### [Fish and Wildlife Service Library][s-fws-library] {#ok-fws-library}
 
@@ -978,7 +1004,7 @@ The U.S. Fish and Wildlife Service's collection of photos, documents, audio and 
 
 **Size:** Thousands of photos, documents and recordings (estimate)
 
-[Terms of reuse][t-fws-library]
+[Terms of reuse for Fish and Wildlife Service Library][t-fws-library]
 
 ### [Getty Museum Open Content][s-getty] {#ok-getty}
 
@@ -990,7 +1016,7 @@ Images and records of artworks, manuscripts and photographs from the J. Paul Get
 
 **Size:** Nearly 88,000 museum images (2024)
 
-[Terms of reuse][t-getty]
+[Terms of reuse for Getty Museum Open Content][t-getty]
 
 ### [Metropolitan Museum of Art Open Access][s-met-museum] {#ok-met-museum}
 
@@ -1012,7 +1038,7 @@ The natural sciences and history collections of Museums Victoria in Melbourne, A
 
 **Size:** More than 1.15 million records
 
-[Terms of reuse][t-museums-victoria]
+[Terms of reuse for Museums Victoria Collections][t-museums-victoria]
 
 ### [National Archives Catalog][s-national-archives] {#ok-national-archives}
 
@@ -1020,11 +1046,11 @@ The records of the United States government held by the National Archives: laws,
 
 **Download:** Open a record and download its digital copies, as images, PDFs, audio or video; the whole catalog is also offered as open data.
 
-**Reuse:** Choose the open items. Government records are in the public domain and may be used freely. In a catalog record, look for Use Restriction Status and start with Unrestricted; for Undetermined, Restricted - Possibly or Restricted - Partly, read the record's notes before you publish. Being able to view a scan does not by itself give permission to reuse it.
+**Reuse:** Choose the open items. Federal records can hold copyrighted material that others supplied. In a catalog record, look for Use Restriction Status and start with Unrestricted; for Undetermined, Restricted - Possibly or Restricted - Partly, read the record's notes before you publish. Being able to view a scan does not by itself give permission to reuse it.
 
 **Size:** More than 457 million scanned pages (March 2026)
 
-[Terms of reuse][t-national-archives]
+[Terms of reuse for National Archives Catalog][t-national-archives]
 
 ### [National Gallery of Art Open Access][s-national-gallery] {#ok-national-gallery}
 
@@ -1036,7 +1062,7 @@ Images and records of artworks at the National Gallery of Art in Washington, fro
 
 **Size:** More than 60,000 images (December 2026)
 
-[Terms of reuse][t-national-gallery]
+[Terms of reuse for National Gallery of Art Open Access][t-national-gallery]
 
 ### [New York Public Library Digital Collections][s-nypl] {#ok-nypl}
 
@@ -1048,7 +1074,7 @@ Maps, photographs, prints, manuscripts, menus, sheet music and rare books from t
 
 **Size:** More than 298,000 public domain items (December 2026)
 
-[Terms of reuse][t-nypl]
+[Terms of reuse for New York Public Library Digital Collections][t-nypl]
 
 ### [Rijksmuseum Collection][s-rijksmuseum] {#ok-rijksmuseum}
 
@@ -1060,7 +1086,7 @@ The national museum of the Netherlands: paintings, prints, drawings, photographs
 
 **Size:** More than 700,000 works with images
 
-[Terms of reuse][t-rijksmuseum]
+[Terms of reuse for Rijksmuseum Collection][t-rijksmuseum]
 
 ### [Smithsonian Open Access][s-smithsonian] {#ok-smithsonian}
 
@@ -1072,7 +1098,7 @@ Images, records and 3D models from the Smithsonian's museums, archives and zoo: 
 
 **Size:** More than 5.2 million items (December 2026)
 
-[Terms of reuse][t-smithsonian]
+[Terms of reuse for Smithsonian Open Access][t-smithsonian]
 
 ### [Trove][s-trove] {#ok-trove}
 
@@ -1084,7 +1110,7 @@ The National Library of Australia's search across hundreds of Australian librari
 
 **Size:** Millions of digitized newspaper pages, pictures and books (estimate)
 
-[Terms of reuse][t-trove]
+[Terms of reuse for Trove][t-trove]
 
 ### [Wellcome Collection Images][s-wellcome] {#ok-wellcome}
 
@@ -1096,7 +1122,7 @@ The images of a London museum and library of health and medicine: manuscripts, p
 
 **Size:** More than 100,000 historical images released for reuse with credit in 2014
 
-[Terms of reuse][t-wellcome]
+[Terms of reuse for Wellcome Collection Images][t-wellcome]
 
 ### [Yale Open Access Collections][s-yale] {#ok-yale}
 
@@ -1108,7 +1134,7 @@ Images and records from Yale University's museums, libraries and archives, searc
 
 **Size:** More than 17 million items
 
-[Terms of reuse][t-yale]
+[Terms of reuse for Yale Open Access Collections][t-yale]
 
 ## Research Books and Articles (11) {#cat-research-books-and-articles}
 
@@ -1124,7 +1150,7 @@ The preprint server, begun at Cornell University, where researchers in physics, 
 
 **Size:** Nearly 3 million papers (March 2026)
 
-[Terms of reuse][t-arxiv]
+[Terms of reuse for arXiv][t-arxiv]
 
 ### [Copernicus Publications][s-copernicus] {#ok-copernicus}
 
@@ -1132,11 +1158,11 @@ The open access publisher of the European Geosciences Union and others, whose pe
 
 **Download:** Open a journal, then an article, and download its PDF; supplements are on the article's page.
 
-**Reuse:** Give credit. Everything it publishes asks only for credit, and has since December 2007; a figure credited to someone else may keep its own terms.
+**Reuse:** Give credit. Look for CC BY on the article; for an older one, check the license agreement that applied, which goes by the date the manuscript was received rather than published. A figure credited to someone else may keep its own terms.
 
 **Size:** 37 journals, publishing about 6,900 articles in a recent year
 
-[Terms of reuse][t-copernicus]
+[Terms of reuse for Copernicus Publications][t-copernicus]
 
 ### [Directory of Open Access Books][s-doab] {#ok-doab}
 
@@ -1168,7 +1194,7 @@ A repository where researchers and institutions share papers, posters, presentat
 
 **Size:** More than 8 million research outputs
 
-[Terms of reuse][t-figshare]
+[Terms of reuse for Figshare][t-figshare]
 
 ### [Frontiers][s-frontiers] {#ok-frontiers}
 
@@ -1180,7 +1206,7 @@ A publisher whose journals are all open access, in science, health, technology, 
 
 **Size:** Hundreds of thousands of articles (December 2026)
 
-[Terms of reuse][t-frontiers]
+[Terms of reuse for Frontiers][t-frontiers]
 
 ### [Journal of Statistical Software][s-jss] {#ok-jss}
 
@@ -1192,7 +1218,7 @@ Articles that teach statistical methods through worked examples in real software
 
 **Size:** About 1,100 articles in 115 volumes (estimate)
 
-[Terms of reuse][t-jss]
+[Terms of reuse for Journal of Statistical Software][t-jss]
 
 ### [Open Book Publishers][s-open-book-publishers] {#ok-open-book-publishers}
 
@@ -1214,7 +1240,7 @@ Journals of research in biology, medicine, public health and other sciences. Man
 
 **Size:** More than a dozen journals; PLOS ONE alone passed 100,000 articles in 2014
 
-[Terms of reuse][t-plos]
+[Terms of reuse for PLOS][t-plos]
 
 ### [PubMed Central Open Access Subset][s-pmc-open-access] {#ok-pmc-open-access}
 
@@ -1232,11 +1258,11 @@ CERN's open repository for research of every kind: papers, reports, theses, pres
 
 **Download:** Open a record and download its files; search can be limited to open access records.
 
-**Reuse:** Choose the open items. Each record states its license, and the usual one asks only for credit; some records use other licenses or are closed. A paper, its data and its software are often separate records with different licenses, so check the record that holds the file you need.
+**Reuse:** Choose the open items. Each record states its license, and the usual one asks only for credit; some records use other licenses or are closed. One record can hold files under different licenses, so match the license to the paper, dataset or other file you mean to reuse.
 
 **Size:** Millions of records (more than 2 million by 2021)
 
-[Terms of reuse][t-zenodo]
+[Terms of reuse for Zenodo][t-zenodo]
 
 ## Textbooks and Courses (8) {#cat-textbooks-and-courses}
 
@@ -1282,7 +1308,7 @@ A search engine for open teaching materials of every kind: lessons, units, readi
 
 **Size:** More than 60,000 resources
 
-[Terms of reuse][t-oer-commons]
+[Terms of reuse for OER Commons][t-oer-commons]
 
 ### [Open Textbook Library][s-open-textbook-library] {#ok-open-textbook-library}
 
@@ -1312,9 +1338,9 @@ Free college courses and the textbooks that go with them, in business, computer 
 
 **Reuse:** Choose the open items. Saylor's own course writing asks only for credit, and some textbooks do too, but most books it republished in 2012 forbid commercial use; choose only titles marked CC BY or CC BY-SA.
 
-**Size:** About 300 courses and more than 100 textbooks (2013)
+**Size:** More than 100 textbooks on its bookshelf, beside its free courses
 
-[Terms of reuse][t-saylor-academy]
+[Terms of reuse for Saylor Academy][t-saylor-academy]
 
 ### [Wikibooks][s-wikibooks] {#ok-wikibooks}
 
@@ -1326,24 +1352,23 @@ Textbooks and manuals written by volunteers, with an especially large shelf on p
 
 **Size:** About 3,450 books with 98,000 pages (2026)
 
-[Terms of reuse][t-wikibooks]
+[Terms of reuse for Wikibooks][t-wikibooks]
 
-## Free to Read, Not Open {#not-open}
+## Other Sources and Why They Are Outside the Directory {#not-open}
 
-These well-known sources are free to read, and many people ask about them, but their terms forbid commercial use or changes, so they are outside this directory's count.
+These sources can help you find or read material, and many people ask about them, but each misses at least one of the directory's requirements: some restrict reuse, some have no clearly marked open part, and others need an account. A single work in one of them may still be open under its own license.
+
+### Restrictions on Reuse {#not-open-reuse}
 
 - [American Library Association publications][n-american-library-association-publications]: The ALA's books, journals and guides are under its copyright; an article or chapter may be shared for workshops, internal library use or a class, but editing or adapting it needs written permission.
 - [Amnesty International][n-amnesty-international]: Its reports on human rights are under CC BY-NC-ND 4.0, which forbids commercial use and changes.
 - [BBC][n-bbc]: Its programs and articles are for personal, noncommercial use; reuse needs the BBC's permission.
 - [Cambridge University Press open access books][n-cambridge-university-press-open-access-books]: Free to read, but most use CC BY-NC-ND or CC BY-NC, which forbid commercial use. Its books under CC BY are listed in the Directory of Open Access Books.
 - [DATA.GOV.HK][n-data-gov-hk]: Hong Kong's open data portal, in English and Chinese; its terms allow commercial use but forbid reselling the data, so it is not open.
-- [data.gov.sg][n-data-gov-sg]: Singapore's open data portal, with thousands of datasets; its Singapore Open Data Licence allows commercial use with credit, but it does not pass its rights on to the people you share the data with, so it falls short of open.
-- [Employer Assistance and Resource Network on Disability Inclusion][n-employer-assistance-and-resource-network-on-disability-inclusion]: AskEARN, the Department of Labor's free guide for employers on recruiting, hiring, keeping and advancing people with disabilities, with checklists, policy guides and courses; it is run by a grantee rather than written by federal employees, and it states no license for reuse.
-- [ERIC][n-eric]: The Department of Education's library of education research, with hundreds of thousands of free full texts; their authors or publishers keep the copyright and let ERIC show them, so reuse beyond fair use needs their permission.
+- [data.gov.sg][n-data-gov-sg]: Singapore's open data portal, with thousands of datasets; its Singapore Open Data Licence allows commercial use with credit, and sharing the data inside an app or website you make, but it limits passing those rights on further, so it falls short of open.
 - [freeCodeCamp][n-freecodecamp]: Its software is open, under the BSD license, but its lessons are copyright freeCodeCamp. For open lessons on the web, see MDN Web Docs.
 - [Google Books][n-google-books]: More than 10 million free books to read and download, mostly public domain scans, but Google's usage guidelines in each file ask for personal, noncommercial use. Many of the same books are in the Internet Archive and Project Gutenberg.
 - [Harvard Library Public Domain Corpus][n-harvard-library-public-domain-corpus]: About a million public domain books, given on request for noncommercial, educational and research use only. Many of the same books are in the Internet Archive and Project Gutenberg.
-- [Heritage New Zealand List][n-heritage-new-zealand-list]: The New Zealand Heritage List, about 6,000 historic places with their stories, is free to read, but its site is copyright Heritage New Zealand and names no open license.
 - [International Committee of the Red Cross][n-international-committee-of-the-red-cross]: Its documents may be copied whole for personal and noncommercial use, but changes are not allowed, and commercial use needs its written permission.
 - [Job Accommodation Network][n-job-accommodation-network]: The Department of Labor's free guide to workplace accommodations for people with disabilities, with an A to Z of disabilities and accommodations; it asks that its materials not be reproduced for profit or changed in substance, so it is not open.
 - [Khan Academy][n-khan-academy]: Free to use for personal learning, but its terms forbid commercial use.
@@ -1352,25 +1377,37 @@ These well-known sources are free to read, and many people ask about them, but t
 - [MIT OpenCourseWare][n-mit-opencourseware]: Free and widely shared, but under CC BY-NC-SA, which forbids commercial use.
 - [National Library of Ireland][n-national-library-of-ireland]: Its catalogue holds hundreds of thousands of digitized photographs, manuscripts and prints, but publishing any of them needs the Library's permission first.
 - [NPR][n-npr]: Its stories may be copied for personal, noncommercial use; any other reuse needs NPR's permission.
-- [NSF Public Access Repository][n-nsf-public-access-repository]: The National Science Foundation's repository of articles and papers from research it funds, free to read and download, but each stays under its authors' or publisher's copyright, and the repository states no license for reuse.
 - [OpenLearn][n-openlearn]: Nearly a thousand free courses from the Open University in the United Kingdom, under CC BY-NC-SA 4.0, which forbids commercial use. For open courses, see Saylor Academy's open titles, the Open Textbook Library and LibreTexts.
 - [OpenStax][n-openstax]: Rice University's textbooks are moving to CC BY-NC-SA for new and updated editions. Earlier editions under CC BY are kept in LibreTexts and listed in the Open Textbook Library.
 - [PBS LearningMedia][n-pbs-learningmedia]: Free for teachers and students, but its licenses are for noncommercial, educational use, and many items may not be changed.
-- [ResearchGate][n-researchgate]: A social network where researchers post their papers; each paper stays under its author's or publisher's copyright, many uploads have been found to infringe a publisher's rights, and some downloads need an account. For open papers, see arXiv, PLOS, Zenodo and the PubMed Central Open Access Subset.
 - [Stanford Encyclopedia of Philosophy][n-stanford-encyclopedia-of-philosophy]: Free to read and download for yourself, but all rights are reserved, and sharing is limited to small groups and noncommercial use. For open philosophy, the Introduction to Philosophy series of textbooks from the Rebus Community is under CC BY, and is found through the Open Textbook Library and the Pressbooks Directory. For formal logic, the [Open Logic Project][x-open-logic] offers each chapter, course textbooks and a complete PDF, under [CC BY 4.0 unless otherwise noted][x-open-logic-license].
 - [Te Ara][n-te-ara]: The Encyclopedia of New Zealand, from the Ministry for Culture and Heritage; its text is under a license that forbids commercial use.
 - [Teach Access Curriculum Repository][n-teach-access-curriculum-repository]: More than 300 lessons, syllabi, slide decks and quizzes for teaching accessibility in college courses, made by faculty in the partnership of universities, tech companies and disability groups that Teach Access brings together. They are under CC BY-NC-SA 4.0, which forbids commercial use. For open lessons, see MDN Web Docs and Microsoft Learn Documentation.
 - [United Nations iLibrary][n-united-nations-ilibrary]: The United Nations' publications may be copied, downloaded or printed for your own personal use; other reuse needs the UN's permission. For open reports from the UN family, see the UNESCO Open Access Repository and the World Bank Open Knowledge Repository.
 - [Visit The USA][n-visit-the-usa]: Brand USA's travel guide to all fifty states, the national tourism office's site. It is free to read, but Brand USA must review and approve every use of its material, and state and local tourism offices keep their copyright too. For an open travel guide, see Wikivoyage; for the national parks, see the National Park Service Publications.
-- [W3C documents][n-w3c-documents]: The specifications and other documents of the World Wide Web Consortium may be copied and shared with their notice, but its Document License grants no right to change them, except in software and its documentation; code examples in them are under W3C's open software license. For open lessons on HTML, CSS and accessibility, see MDN Web Docs.
+- [W3C documents][n-w3c-documents]: Documents of the World Wide Web Consortium under its Document License may be copied and shared with their notice, but that license grants no right to change them, except in software and its documentation. Documents under W3C's Software and Document License, named in their notice, may be changed, and code examples are under it too. For open lessons on HTML, CSS and accessibility, see MDN Web Docs.
 - [World Health Organization][n-world-health-organization]: Its publications are under CC BY-NC-SA 3.0 IGO, which forbids commercial use; articles in its Bulletin are under CC BY 3.0 IGO and are found through PubMed Central.
+
+### Rights Vary or Are Unclear {#not-open-unclear}
+
+- [Employer Assistance and Resource Network on Disability Inclusion][n-employer-assistance-and-resource-network-on-disability-inclusion]: AskEARN, the Department of Labor's free guide for employers on recruiting, hiring, keeping and advancing people with disabilities, with checklists, policy guides and courses; it is run by a grantee rather than written by federal employees, and it states no license for reuse.
+- [ERIC][n-eric]: The Department of Education's library of education research, with hundreds of thousands of free full texts; their authors or publishers keep the copyright and let ERIC show them, so reuse beyond fair use needs their permission.
+- [Heritage New Zealand List][n-heritage-new-zealand-list]: The New Zealand Heritage List, about 6,000 historic places with their stories, is free to read, but its site is copyright Heritage New Zealand and names no open license.
+- [NSF Public Access Repository][n-nsf-public-access-repository]: The National Science Foundation's repository of articles and papers from research it funds, free to read and download, but each stays under its authors' or publisher's copyright, and the repository states no license for reuse.
+- [ResearchGate][n-researchgate]: A social network where researchers post their papers; letting ResearchGate host a paper is not an open license, so each stays under its author's or publisher's copyright unless the author grants one, and some downloads need an account. For open papers, see arXiv, PLOS, Zenodo and the PubMed Central Open Access Subset.
+
+### Download or Catalog Limits {#not-open-access}
+
+- [Dryad][n-dryad]: A nonprofit repository of research data from every field, released under CC0, which asks nothing; but since 11 December 2026, downloading its files needs a login, though anyone can still search and browse it.
 
 ## Reusing What You Find {#reusing}
 
 1. **Check the exact item.** Read the license on the book, page or record itself, not only the site's general terms. Keep a simple list, such as a text file beside your copies, of each item's address, title, author or agency, license and the date you got it.
 2. **Follow the license.** For material that asks for credit, name the author and source, link the license, and say what you changed. For share-alike material, do the same, and when you share an adaptation, such as an edited version or a translation, share it on the same terms; an unchanged article you include beside your own work keeps its license without passing it to your work. Public domain material asks nothing, though credit is still a kindness to readers.
 3. **Check each part.** A book may hold a photo, map or quotation under other terms. Leave out any part whose terms are unclear.
-4. **Keep a copy that works for you.** A free download may be one file or a page you save yourself. With a screen reader, an EPUB or a web page usually reads better than a scanned PDF. To save a whole lesson or site for reading offline, a website-copying tool such as wget or HTTrack, or a browser extension such as SingleFile, can do it for you, where the site's terms allow.
+4. **Keep a copy that works for you.** A free download may be one file or a page you save yourself. With a screen reader, an EPUB or a web page usually reads better than a scanned PDF. A browser extension such as SingleFile saves one page at a time; a website-copying tool such as wget or HTTrack can save a small site, where its terms allow, though an interactive course may not work offline.
+5. **Save the terms beside the file.** Keep the license text, or a dated copy of the rights page, with the item's edition and identifier. A publisher may change its terms for later releases.
+6. **Test the copy.** Open the saved file offline and check that the text, navigation and any promised audio or captions are there. For a scan, check that the text can be searched, and compare quotations with the original.
 
 For example, if you shorten a chapter of BCcampus's Accessibility Toolkit and add examples, your credit could read:
 
@@ -1404,7 +1441,6 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Digital Public Library of America](#ok-dpla) (Museum and Library Collections)
 - [DigitalNZ](#ok-digitalnz) (Museum and Library Collections)
 - [Directory of Open Access Books](#ok-doab) (Research Books and Articles)
-- [Dryad](#ok-dryad) (Data and Maps)
 - [Early English Books Online Text Creation Partnership](#ok-eebo-tcp) (Books and Audiobooks)
 - [eCampusOntario Open Library](#ok-ecampusontario) (Textbooks and Courses)
 - [Education Counts](#ok-education-counts) (Government Publications)
@@ -1415,6 +1451,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Fish and Wildlife Service Library](#ok-fws-library) (Museum and Library Collections)
 - [Flickr Commons](#ok-flickr-commons) (Images, Audio and Video)
 - [Frontiers](#ok-frontiers) (Research Books and Articles)
+- [GeoNames](#ok-geonames) (Data and Maps)
 - [Getty Museum Open Content](#ok-getty) (Museum and Library Collections)
 - [GOV.UK Research and Statistics](#ok-govuk) (Government Publications)
 - [Government Accountability Office Reports](#ok-gao) (Government Publications)
@@ -1428,9 +1465,12 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Internet Archive Texts](#ok-internet-archive) (Books and Audiobooks)
 - [Journal of Statistical Software](#ok-jss) (Research Books and Articles)
 - [Library of Congress Country Studies](#ok-country-studies) (Encyclopedias and Reference)
+- [Library of Congress National Screening Room](#ok-national-screening-room) (Images, Audio and Video)
+- [Library of Congress Selected Digitized Books](#ok-loc-selected-books) (Books and Audiobooks)
 - [LibreTexts](#ok-libretexts) (Textbooks and Courses)
 - [LibriVox](#ok-librivox) (Books and Audiobooks)
 - [MDN Web Docs](#ok-mdn) (Coding and Data Skills)
+- [MedlinePlus Genetics](#ok-medlineplus-genetics) (Encyclopedias and Reference)
 - [Metropolitan Museum of Art Open Access](#ok-met-museum) (Museum and Library Collections)
 - [Microsoft Learn Documentation](#ok-microsoft-learn) (Coding and Data Skills)
 - [Museums Victoria Collections](#ok-museums-victoria) (Museum and Library Collections)
@@ -1481,7 +1521,6 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wiktionary](#ok-wiktionary) (Encyclopedias and Reference)
 - [World Bank Data Catalog](#ok-world-bank-data) (Data and Maps)
 - [World Bank Open Knowledge Repository](#ok-world-bank) (Government Publications)
-- [The World Factbook, Past Editions](#ok-world-factbook) (Encyclopedias and Reference)
 - [Yale Open Access Collections](#ok-yale) (Museum and Library Collections)
 - [Zenodo](#ok-zenodo) (Research Books and Articles)
 
@@ -1492,7 +1531,6 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Art Institute of Chicago Open Access](#ok-art-institute-chicago)
 - [Cleveland Museum of Art Open Access](#ok-cleveland-museum)
 - [Congressional Research Service Reports](#ok-crs-reports)
-- [Dryad](#ok-dryad)
 - [Early English Books Online Text Creation Partnership](#ok-eebo-tcp)
 - [Getty Museum Open Content](#ok-getty)
 - [Government Accountability Office Reports](#ok-gao)
@@ -1500,7 +1538,9 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Historic American Buildings Survey, Engineering Record and Landscapes Survey](#ok-habs)
 - [Institute of Education Sciences](#ok-ies)
 - [Library of Congress Country Studies](#ok-country-studies)
+- [Library of Congress Selected Digitized Books](#ok-loc-selected-books)
 - [LibriVox](#ok-librivox)
+- [MedlinePlus Genetics](#ok-medlineplus-genetics)
 - [Metropolitan Museum of Art Open Access](#ok-met-museum)
 - [National Gallery of Art Open Access](#ok-national-gallery)
 - [Natural Earth](#ok-natural-earth)
@@ -1512,10 +1552,9 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Standard Ebooks](#ok-standard-ebooks)
 - [USGS Publications Warehouse](#ok-usgs)
 - [Wikidata](#ok-wikidata)
-- [The World Factbook, Past Editions](#ok-world-factbook)
 - [Yale Open Access Collections](#ok-yale)
 
-### Give credit (21) {#terms-credit}
+### Give credit (22) {#terms-credit}
 
 - [Australian Bureau of Statistics](#ok-abs)
 - [Australian Heritage Database](#ok-australian-heritage)
@@ -1526,6 +1565,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Education Counts](#ok-education-counts)
 - [FAOSTAT](#ok-faostat)
 - [Frontiers](#ok-frontiers)
+- [GeoNames](#ok-geonames)
 - [GOV.UK Research and Statistics](#ok-govuk)
 - [Hansard](#ok-hansard)
 - [House of Commons Library Research Briefings](#ok-commons-library)
@@ -1550,7 +1590,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikivoyage](#ok-wikivoyage)
 - [Wiktionary](#ok-wiktionary)
 
-### Choose the open items (50) {#terms-choose}
+### Choose the open items (51) {#terms-choose}
 
 - [arXiv](#ok-arxiv)
 - [Auckland Museum Collections Online](#ok-auckland-museum)
@@ -1576,6 +1616,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Historic Environment Scotland Designations](#ok-hes)
 - [Humanitarian Data Exchange](#ok-hdx)
 - [Internet Archive Texts](#ok-internet-archive)
+- [Library of Congress National Screening Room](#ok-national-screening-room)
 - [LibreTexts](#ok-libretexts)
 - [Microsoft Learn Documentation](#ok-microsoft-learn)
 - [Museums Victoria Collections](#ok-museums-victoria)
@@ -1610,6 +1651,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [n-cambridge-university-press-open-access-books]: https://www.cambridge.org/core/open-research/open-access-books
 [n-data-gov-hk]: https://data.gov.hk/en/faq
 [n-data-gov-sg]: https://data.gov.sg/open-data-licence
+[n-dryad]: https://blog.datadryad.org/2026/12/11/bots-force-dryad-to-require-log-in-to-download-open-data/
 [n-employer-assistance-and-resource-network-on-disability-inclusion]: https://askearn.org/
 [n-eric]: https://eric.ed.gov/
 [n-freecodecamp]: https://www.freecodecamp.org/
@@ -1663,7 +1705,6 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-digitalnz]: https://digitalnz.org/
 [s-doab]: https://www.doabooks.org/
 [s-dpla]: https://dp.la/
-[s-dryad]: https://datadryad.org/
 [s-ecampusontario]: https://openlibrary.ecampusontario.ca/
 [s-education-counts]: https://www.educationcounts.govt.nz/publications
 [s-eebo-tcp]: https://ota.ox.ac.uk/llds/xmlui/handle/20.500.14106/5
@@ -1675,6 +1716,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-frontiers]: https://www.frontiersin.org/journals
 [s-fws-library]: https://www.fws.gov/library
 [s-gao]: https://www.gao.gov/
+[s-geonames]: https://www.geonames.org/
 [s-getty]: https://www.getty.edu/art/collection/
 [s-govinfo]: https://www.govinfo.gov/
 [s-govuk]: https://www.gov.uk/search/research-and-statistics
@@ -1687,13 +1729,16 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-jss]: https://www.jstatsoft.org/
 [s-libretexts]: https://libretexts.org/
 [s-librivox]: https://librivox.org/
+[s-loc-selected-books]: https://www.loc.gov/collections/selected-digitized-books/
 [s-mdn]: https://developer.mozilla.org/en-US/
+[s-medlineplus-genetics]: https://medlineplus.gov/genetics/
 [s-met-museum]: https://www.metmuseum.org/hubs/open-access
 [s-microsoft-learn]: https://learn.microsoft.com/
 [s-museums-victoria]: https://collections.museumsvictoria.com.au/
 [s-nasa-images]: https://images.nasa.gov/
 [s-national-archives]: https://catalog.archives.gov/
 [s-national-gallery]: https://www.nga.gov/artworks/free-images-and-open-access
+[s-national-screening-room]: https://www.loc.gov/collections/national-screening-room/
 [s-natural-earth]: https://www.naturalearthdata.com/
 [s-nci-dictionary]: https://www.cancer.gov/publications/dictionaries/cancer-terms
 [s-nhle]: https://historicengland.org.uk/listing/the-list/
@@ -1737,7 +1782,6 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-wiktionary]: https://en.wiktionary.org/
 [s-world-bank]: https://openknowledge.worldbank.org/
 [s-world-bank-data]: https://datacatalog.worldbank.org/
-[s-world-factbook]: https://www.gutenberg.org/ebooks/35830
 [s-world-heritage]: https://whc.unesco.org/
 [s-yale]: https://lux.collections.yale.edu/
 [s-zenodo]: https://zenodo.org/
@@ -1759,7 +1803,6 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-data-gov-uk]: https://www.data.gov.uk/about
 [t-digitalnz]: https://digitalnz.org/help/reusing-items-on-digitalnz-and-copyright
 [t-dpla]: https://dp.la/about/terms-conditions
-[t-dryad]: https://datadryad.org/terms
 [t-education-counts]: https://www.educationcounts.govt.nz/site-info/privacy
 [t-eebo-tcp]: https://textcreationpartnership.org/tcp-texts/eebo-tcp-early-english-books-online/
 [t-eu-publications]: https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
@@ -1769,6 +1812,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-frontiers]: https://www.frontiersin.org/about/open-access
 [t-fws-library]: https://fws.gov/library/collections/fws-behind-lens
 [t-gao]: https://www.gao.gov/copyright
+[t-geonames]: https://www.geonames.org/export/
 [t-getty]: https://www.getty.edu/projects/open-content-program/
 [t-govinfo]: https://www.govinfo.gov/about/policies
 [t-govuk]: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
@@ -1780,12 +1824,15 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-internet-archive]: https://help.archive.org/help/rights/
 [t-jss]: https://www.jstatsoft.org/index.php/jss/about
 [t-librivox]: https://librivox.org/pages/public-domain/
+[t-loc-selected-books]: https://data.labs.loc.gov/digitized-books/
 [t-mdn]: https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+[t-medlineplus-genetics]: https://medlineplus.gov/about/using/usingcontent/
 [t-microsoft-learn]: https://github.com/MicrosoftDocs
 [t-museums-victoria]: https://collections.museumsvictoria.com.au/about
 [t-nasa-images]: https://www.nasa.gov/nasa-brand-center/images-and-media/
 [t-national-archives]: https://www.archives.gov/faqs
 [t-national-gallery]: https://www.nga.gov/notices.html
+[t-national-screening-room]: https://www.loc.gov/collections/national-screening-room/about-this-collection/
 [t-natural-earth]: https://www.naturalearthdata.com/about/terms-of-use/
 [t-nci-dictionary]: https://www.cancer.gov/policies/copyright-reuse
 [t-nhle]: https://historicengland.org.uk/terms/website-terms-conditions/open-data-hub/
@@ -1821,7 +1868,6 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-wiktionary]: https://en.wiktionary.org/wiki/Wiktionary:Copyrights
 [t-world-bank]: https://www.worldbank.org/ext/en/legal/terms-conditions/open-knowledge-repository
 [t-world-bank-data]: https://datacatalog.worldbank.org/public-licenses
-[t-world-factbook]: https://www.cia.gov/stories/story/spotlighting-the-world-factbook-as-we-bid-a-fond-farewell/
 [t-world-heritage]: https://whc.unesco.org/en/licenses
 [t-yale]: https://lux.collections.yale.edu/content/open-access
 [t-zenodo]: https://help.zenodo.org/docs/deposit/describe-records/licenses
@@ -1829,6 +1875,9 @@ Keep any other notices that come with what you reuse, and for government materia
 [x-congress]: https://www.congress.gov/
 [x-country-profiles]: https://www.loc.gov/collections/country-profiles/about-this-collection/
 [x-crs-help]: https://ask.loc.gov/law/faq/438559
+[x-factbook-2010]: https://www.gutenberg.org/ebooks/35830
+[x-genetics-data]: https://medlineplus.gov/about/developers/geneticsdatafilesapi/
+[x-geonames-dump]: https://download.geonames.org/export/dump/
 [x-kiwix]: https://get.kiwix.org/en/solutions/catalog/
 [x-open-logic]: https://openlogicproject.org/download/
 [x-open-logic-license]: https://openlogicproject.org/olp-license/
