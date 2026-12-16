@@ -1,10 +1,10 @@
 ---
 title: "Open Knowledge"
-subtitle: "A Directory of 107 Collections of English Knowledge That Anyone May Download, Reuse and Share"
+subtitle: "A Directory of 109 Collections of English Knowledge That Anyone May Download, Reuse and Share"
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, images and video, cataloged in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.18.1"
+version: "v1.18.2"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,11 +16,11 @@ keywords:
   - Creative Commons
 ---
 
-Version 1.18.1, December 2026
+Version 1.18.2, December 2026
 
 ## Introduction {#introduction}
 
-Open Knowledge is a directory of 107 large collections for intellectual quests: learning, research and understanding the world. From around the world, they hold writing, pictures, recordings, films and data that you can search or browse in English, then download, use, change and share, for any purpose, even to sell. Some collections are open in full; for the others, the entry says which items to choose. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms. The catalogs describe their items in English; the works themselves may be in other languages.
+Open Knowledge is a directory of 109 large collections for intellectual quests: learning, research and understanding the world. From around the world, they hold writing, pictures, recordings, films and data that you can search or browse in English, then download, use, change and share, for any purpose, even to sell. Some collections are open in full; for the others, the entry says which items to choose. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms. The catalogs describe their items in English; the works themselves may be in other languages.
 
 Open is more than free. Much of what is free on the web is free only to read: you may not copy it into a book you sell, read it aloud for a podcast, or adapt it for a class. The collections here are open in the sense of the [Open Definition][open-definition], which says knowledge is open when anyone is free to access, use, modify and share it. A license that asks for credit or share-alike still meets that test. One that forbids commercial use or changes does not.
 
@@ -35,7 +35,7 @@ A collection is included when all of the following are true:
 
 Collections are grouped by kind, under a heading at level 2 for each group. Each collection's title is a heading at level 3 and a link to the collection itself. Under it come a description, then its fields in alphabetical order: Download, Reuse and Size, where a size marked as an estimate is our own rough count. Last comes a link to the collection's own terms of reuse, where they have a page of their own. Each Reuse field begins with one of four phrases, which name the most that the collection's open items ask of you. An entry uses one of the first three when its heading or download steps lead straight to a clearly bounded open set, and the fourth when you must check items one by one:
 
-- **No conditions:** the material has no copyright conditions in the United States, because it is in the public domain or its owner has given up all rights. Use it any way you like, though other rights, such as privacy or trademarks, may still apply.
+- **No conditions:** the material has no copyright conditions in the United States, because it is in the public domain or its owner has given up all rights. Use it any way you like, though other rights, such as privacy or trademarks, may still apply. A collection may still ask for credit as a courtesy; giving it is kind but not required.
 - **Give credit:** name the creator or source, in the way the collection asks. If you change the material, say so.
 - **Give credit and share alike:** give credit, and if you share something you made from the material, such as an edited version or a translation, put it under the same license, or one the original license names as compatible.
 - **Choose the open items:** some items are open and some are not, so check each item's record and take only those whose terms allow both commercial use and changes.
@@ -62,13 +62,13 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 - [By the Numbers](#by-the-numbers)
 - [Books and Audiobooks (7)](#cat-books-and-audiobooks)
 - [Coding and Data Skills (4)](#cat-coding-and-data-skills)
-- [Data and Maps (15)](#cat-data-and-maps)
+- [Data and Maps (16)](#cat-data-and-maps)
 - [Encyclopedias and Reference (9)](#cat-encyclopedias-and-reference)
 - [Government Publications (20)](#cat-government-publications)
 - [Historic Places (8)](#cat-historic-places)
 - [Images, Audio and Video (6)](#cat-images-audio-and-video)
 - [Museum and Library Collections (19)](#cat-museum-and-library-collections)
-- [Research Books and Articles (11)](#cat-research-books-and-articles)
+- [Research Books and Articles (12)](#cat-research-books-and-articles)
 - [Textbooks and Courses (8)](#cat-textbooks-and-courses)
 - [Other Sources and Why They Are Outside the Directory](#not-open)
 - [Reusing What You Find](#reusing)
@@ -77,9 +77,9 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 
 ## By the Numbers {#by-the-numbers}
 
-- 107 collections in 10 groups.
-- 25 collections ask nothing at all, 22 ask only for credit, and 8 ask for credit and share-alike; in the other 52, you choose the open items.
-- For a project you want to publish under your own terms, start with the 47 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
+- 109 collections in 10 groups.
+- 26 collections ask nothing at all, 22 ask only for credit, and 8 ask for credit and share-alike; in the other 53, you choose the open items.
+- For a project you want to publish under your own terms, start with the 48 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
 - Museum and Library Collections has the most mixed collections, 10 of 19, and Textbooks and Courses the highest share of them, 7 of 8. In both, read each item's own license before you reuse it.
 - 7 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikimedia Commons, Wikipedia, Wikisource, Wikivoyage and Wiktionary.
 
@@ -151,7 +151,7 @@ The oldest digital library, with tens of thousands of classic books typed in by 
 
 Classic books from the public domain, carefully proofread and formatted, with clean headings, a table of contents and notes. A good choice when you want an old book to read smoothly with a screen reader.
 
-**Download:** Download each book free as an EPUB, a Kindle file, or one of several other formats.
+**Download:** Download each book free as an EPUB, an advanced EPUB with fuller markup for newer reading systems, a Kindle file (AZW3) or a Kobo file (kepub).
 
 **Reuse:** No conditions. The books are believed to be in the public domain in the United States, and Standard Ebooks gives its own work on them, from the formatting to the covers, to the public domain too.
 
@@ -223,7 +223,7 @@ Step-by-step tutorials that teach people in the humanities to work with digital 
 
 [Terms of reuse for Programming Historian][t-programming-historian]
 
-## Data and Maps (15) {#cat-data-and-maps}
+## Data and Maps (16) {#cat-data-and-maps}
 
 Datasets and map data from governments, international organizations, researchers and volunteers around the world, as tables and map files, each listed with a description of what it measures or shows.
 
@@ -328,6 +328,18 @@ The United Nations' open platform for data about crises and the places they affe
 **Size:** About 20,000 datasets (2025)
 
 [Terms of reuse for Humanitarian Data Exchange][t-hdx]
+
+### [The National Map Downloader][s-national-map] {#ok-national-map}
+
+The U.S. Geological Survey's map data for the United States: elevation, rivers and lakes, place names, boundaries, buildings and roads, and its topographic maps, old and new.
+
+**Download:** Choose an area and the kinds of data you want, then download the files listed. Aerial photographs (NAIP) need an EarthExplorer account, so skip them.
+
+**Reuse:** No conditions. The USGS says data from The National Map is free and in the public domain, and asks for a credit line when you reuse it.
+
+**Size:** Nationwide coverage in many layers, with hundreds of thousands of files (estimate)
+
+[Terms of reuse for The National Map Downloader][t-national-map]
 
 ### [Natural Earth][s-natural-earth] {#ok-natural-earth}
 
@@ -991,7 +1003,7 @@ One search across the digital collections of hundreds of American libraries, arc
 
 **Reuse:** Choose the open items. Each item carries its library's rights statement: choose No Copyright - United States or public domain, and leave items In Copyright. The catalog records themselves are given to the public domain.
 
-**Size:** More than 22 million items (2018)
+**Size:** About 50 million items (March 2026)
 
 [Terms of reuse for Digital Public Library of America][t-dpla]
 
@@ -1149,7 +1161,7 @@ Images and records from Yale University's museums, libraries and archives, searc
 
 [Terms of reuse for Yale Open Access Collections][t-yale]
 
-## Research Books and Articles (11) {#cat-research-books-and-articles}
+## Research Books and Articles (12) {#cat-research-books-and-articles}
 
 Scholarly books, preprints and journal articles that are free to read and, where their licenses say so, to reuse.
 
@@ -1186,6 +1198,18 @@ A catalog of peer-reviewed academic books from many publishers, including univer
 **Reuse:** Choose the open items. Licenses differ from book to book: choose those marked CC BY, CC BY-SA or CC0, which ask at most for credit and share-alike, and check the copyright page for chapters or images with other terms.
 
 **Size:** More than 112,500 books (December 2026)
+
+### [Directory of Open Access Journals][s-doaj] {#ok-doaj}
+
+An independent index of peer-reviewed open access journals in every field, with records for millions of their articles, each with its journal, subject, language and license.
+
+**Download:** Search articles, filter by license, and follow an article's link to its full text at the journal, where it downloads free.
+
+**Reuse:** Choose the open items. Use the license filter to keep articles under CC BY or CC BY-SA, and skip NC and ND. DOAJ's own journal records ask for credit and share-alike.
+
+**Size:** 22,640 journals (February 2026), with millions of article records (estimate)
+
+[Terms of reuse for Directory of Open Access Journals][t-doaj]
 
 ### [eScholarship][s-escholarship] {#ok-escholarship}
 
@@ -1454,6 +1478,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Digital Public Library of America](#ok-dpla) (Museum and Library Collections)
 - [DigitalNZ](#ok-digitalnz) (Museum and Library Collections)
 - [Directory of Open Access Books](#ok-doab) (Research Books and Articles)
+- [Directory of Open Access Journals](#ok-doaj) (Research Books and Articles)
 - [Early English Books Online Text Creation Partnership](#ok-eebo-tcp) (Books and Audiobooks)
 - [eCampusOntario Open Library](#ok-ecampusontario) (Textbooks and Courses)
 - [Education Counts](#ok-education-counts) (Government Publications)
@@ -1492,6 +1517,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [National Gallery of Art Open Access](#ok-national-gallery) (Museum and Library Collections)
 - [National Heritage List for England](#ok-nhle) (Historic Places)
 - [National Inventory of Architectural Heritage](#ok-niah) (Historic Places)
+- [The National Map Downloader](#ok-national-map) (Data and Maps)
 - [National Park Service Publications](#ok-nps) (Government Publications)
 - [National Register of Historic Places](#ok-nrhp) (Historic Places)
 - [Natural Earth](#ok-natural-earth) (Data and Maps)
@@ -1540,7 +1566,7 @@ Keep any other notices that come with what you reuse, and for government materia
 
 ## Appendix B: Collections by Terms {#appendix-b-collections-by-terms}
 
-### No conditions (25) {#terms-none}
+### No conditions (26) {#terms-none}
 
 - [Art Institute of Chicago Open Access](#ok-art-institute-chicago)
 - [Cleveland Museum of Art Open Access](#ok-cleveland-museum)
@@ -1557,6 +1583,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [MedlinePlus Genetics](#ok-medlineplus-genetics)
 - [Metropolitan Museum of Art Open Access](#ok-met-museum)
 - [National Gallery of Art Open Access](#ok-national-gallery)
+- [The National Map Downloader](#ok-national-map)
 - [Natural Earth](#ok-natural-earth)
 - [New York Public Library Digital Collections](#ok-nypl)
 - [NIST Technical Series Publications](#ok-nist)
@@ -1604,7 +1631,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikivoyage](#ok-wikivoyage)
 - [Wiktionary](#ok-wiktionary)
 
-### Choose the open items (52) {#terms-choose}
+### Choose the open items (53) {#terms-choose}
 
 - [arXiv](#ok-arxiv)
 - [Auckland Museum Collections Online](#ok-auckland-museum)
@@ -1621,6 +1648,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Digital Public Library of America](#ok-dpla)
 - [DigitalNZ](#ok-digitalnz)
 - [Directory of Open Access Books](#ok-doab)
+- [Directory of Open Access Journals](#ok-doaj)
 - [eCampusOntario Open Library](#ok-ecampusontario)
 - [eScholarship](#ok-escholarship)
 - [EU Publications](#ok-eu-publications)
@@ -1719,6 +1747,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-data-govt-nz]: https://catalogue.data.govt.nz/
 [s-digitalnz]: https://digitalnz.org/
 [s-doab]: https://www.doabooks.org/
+[s-doaj]: https://doaj.org/
 [s-dpla]: https://dp.la/
 [s-ecampusontario]: https://openlibrary.ecampusontario.ca/
 [s-education-counts]: https://www.educationcounts.govt.nz/publications
@@ -1753,6 +1782,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-nasa-images]: https://images.nasa.gov/
 [s-national-archives]: https://catalog.archives.gov/
 [s-national-gallery]: https://www.nga.gov/artworks/free-images-and-open-access
+[s-national-map]: https://apps.nationalmap.gov/downloader/
 [s-national-screening-room]: https://www.loc.gov/collections/national-screening-room/
 [s-natural-earth]: https://www.naturalearthdata.com/
 [s-nci-dictionary]: https://www.cancer.gov/publications/dictionaries/cancer-terms
@@ -1818,6 +1848,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-data-gov-in]: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
 [t-data-gov-uk]: https://www.data.gov.uk/about
 [t-digitalnz]: https://digitalnz.org/help/reusing-items-on-digitalnz-and-copyright
+[t-doaj]: https://doaj.org/terms
 [t-dpla]: https://dp.la/about/terms-conditions
 [t-education-counts]: https://www.educationcounts.govt.nz/site-info/privacy
 [t-eebo-tcp]: https://textcreationpartnership.org/tcp-texts/eebo-tcp-early-english-books-online/
@@ -1848,6 +1879,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-nasa-images]: https://www.nasa.gov/nasa-brand-center/images-and-media/
 [t-national-archives]: https://www.archives.gov/faqs
 [t-national-gallery]: https://www.nga.gov/notices.html
+[t-national-map]: https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
 [t-national-screening-room]: https://www.loc.gov/collections/national-screening-room/about-this-collection/
 [t-natural-earth]: https://www.naturalearthdata.com/about/terms-of-use/
 [t-nci-dictionary]: https://www.cancer.gov/policies/copyright-reuse
