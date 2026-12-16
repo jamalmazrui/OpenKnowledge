@@ -1,10 +1,10 @@
 ---
 title: "Open Knowledge"
-subtitle: "A Directory of 106 Collections of English Knowledge That Anyone May Download, Reuse and Share"
+subtitle: "A Directory of 107 Collections of English Knowledge That Anyone May Download, Reuse and Share"
 description: "Large free collections of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, images and video, cataloged in English, each open for anyone to download, change and share, even commercially, at most with credit or share-alike."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.18.0"
+version: "v1.18.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -16,11 +16,11 @@ keywords:
   - Creative Commons
 ---
 
-Version 1.18.0, December 2026
+Version 1.18.1, December 2026
 
 ## Introduction {#introduction}
 
-Open Knowledge is a directory of 106 large collections for intellectual quests: learning, research and understanding the world. From around the world, they hold writing, pictures, recordings, films and data that you can search or browse in English, then download, use, change and share, for any purpose, even to sell. Some collections are open in full; for the others, the entry says which items to choose. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms. The catalogs describe their items in English; the works themselves may be in other languages.
+Open Knowledge is a directory of 107 large collections for intellectual quests: learning, research and understanding the world. From around the world, they hold writing, pictures, recordings, films and data that you can search or browse in English, then download, use, change and share, for any purpose, even to sell. Some collections are open in full; for the others, the entry says which items to choose. Some ask for nothing at all. Others ask only that you give credit, or that you share what you make from them under the same terms. The catalogs describe their items in English; the works themselves may be in other languages.
 
 Open is more than free. Much of what is free on the web is free only to read: you may not copy it into a book you sell, read it aloud for a podcast, or adapt it for a class. The collections here are open in the sense of the [Open Definition][open-definition], which says knowledge is open when anyone is free to access, use, modify and share it. A license that asks for credit or share-alike still meets that test. One that forbids commercial use or changes does not.
 
@@ -28,6 +28,7 @@ A collection is included when all of the following are true:
 
 - It is a large catalog in English: many separately described items, each with its own English record giving details such as title, author, date, place or subject, and a search or index that leads to those records. A record may be a book, article, lesson, dictionary entry, dataset, place or media file, from any country. A site search alone, a single book, or a website of a few guides does not count, and a large portal counts only when you can pick out a substantial open part of it.
 - For pictures, recordings and films, the English record names the subject, so you can know what an item is about before you open it. The detail varies: a title may name a work without saying what it shows or says. Entries mention image descriptions, alt text, captions or transcripts when a collection offers them.
+- A recording that teaches or explains a subject speaks English, or has English captions or a transcript that carries the lesson. Silent footage and pictures qualify when their English records explain what they show.
 - It can be downloaded free, with no account needed. Downloading may mean a packaged file, such as an EPUB, PDF, MP3, MP4, JPEG or CSV file, or a web page you save yourself.
 - Its material, or a part it clearly marks, is in the public domain or under a license that asks at most for credit and share-alike.
 - It serves an intellectual quest by recording and passing on human knowledge, of literature, history, science, art and other subjects: books, lessons, reference, research, records, data, maps, and pictures, sound and film of the world. Collections kept mainly for entertainment or for the enjoyment of art are left out, though art history is in; so is music, but only where a collection records knowledge and catalogs it that way. Software projects are left out, though cataloged lessons about software are in.
@@ -65,7 +66,7 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 - [Encyclopedias and Reference (9)](#cat-encyclopedias-and-reference)
 - [Government Publications (20)](#cat-government-publications)
 - [Historic Places (8)](#cat-historic-places)
-- [Images, Audio and Video (5)](#cat-images-audio-and-video)
+- [Images, Audio and Video (6)](#cat-images-audio-and-video)
 - [Museum and Library Collections (19)](#cat-museum-and-library-collections)
 - [Research Books and Articles (11)](#cat-research-books-and-articles)
 - [Textbooks and Courses (8)](#cat-textbooks-and-courses)
@@ -76,8 +77,8 @@ Each collection belongs to its publishers, who set its terms; a license can chan
 
 ## By the Numbers {#by-the-numbers}
 
-- 106 collections in 10 groups.
-- 25 collections ask nothing at all, 22 ask only for credit, and 8 ask for credit and share-alike; in the other 51, you choose the open items.
+- 107 collections in 10 groups.
+- 25 collections ask nothing at all, 22 ask only for credit, and 8 ask for credit and share-alike; in the other 52, you choose the open items.
 - For a project you want to publish under your own terms, start with the 47 collections that need at most credit; check each entry for which material qualifies, and keep any required notices with what you reuse.
 - Museum and Library Collections has the most mixed collections, 10 of 19, and Textbooks and Courses the highest share of them, 7 of 8. In both, read each item's own license before you reuse it.
 - 7 come from volunteer projects of the Wikimedia Foundation: Wikibooks, Wikidata, Wikimedia Commons, Wikipedia, Wikisource, Wikivoyage and Wiktionary.
@@ -114,7 +115,7 @@ A digital library of scanned books and documents from libraries around the world
 
 A growing collection of books and other printed works from the Library of Congress's general collections that it can make openly available, most published in the United States and in English.
 
-**Download:** Open a book and choose a download from its list of formats. For many books at once, the Library's data package gives their text and metadata as files.
+**Download:** Open a book and choose a download from its list of formats. For many books at once, the Library's [data package and sample][x-loc-books-data] give text and metadata as files: the package indexes 90,414 dated books, some without text, and the sample 1,000.
 
 **Reuse:** No conditions. The Library states that the books in this collection are in the public domain and free to use and reuse; it asks for the credit line Library of Congress.
 
@@ -136,7 +137,7 @@ Volunteers read public domain books aloud: novels, history, science, poetry and 
 
 ### [Project Gutenberg][s-project-gutenberg] {#ok-project-gutenberg}
 
-The oldest digital library, with tens of thousands of classic books typed in by volunteers. Its bookshelves group them by subject, from science and travel to history and literature. []{#ok-world-factbook}For the world as it was, search it for CIA World Factbook: its yearly editions from 1990 to 2010 are here, such as [the 2010 edition][x-factbook-2010], so check each one's year.
+The oldest digital library, with tens of thousands of classic books typed in by volunteers. Its bookshelves group them by subject, from science and travel to history and literature. For the world as it was, search it for <span id="ok-world-factbook">CIA World Factbook</span>: its yearly editions from 1990 to 2010 are here, such as [the 2010 edition][x-factbook-2010], so check each one's year.
 
 **Download:** Choose EPUB, Kindle, plain text or a web page for each book.
 
@@ -414,7 +415,7 @@ Book-length studies of foreign countries by the Library of Congress's Federal Re
 
 The National Library of Medicine's plain-language summaries of genetic conditions, genes and chromosomes, with Help Me Understand Genetics, a handbook that runs from the basics of DNA to precision medicine.
 
-**Download:** Browse by condition, gene or chromosome and save a page. Every summary is also in one XML file, and each page in XML or JSON, as its [data files page][x-genetics-data] explains.
+**Download:** Browse by condition, gene or chromosome and save a page. Every summary is also in [one XML file][x-genetics-xml], and each condition, gene, chromosome and mitochondrial DNA page in XML or JSON, as its [data files page][x-genetics-data] explains.
 
 **Reuse:** No conditions. The summaries on its condition, gene and chromosome pages, and the handbook, are in the public domain; pictures and linked pages from others may not be.
 
@@ -848,7 +849,7 @@ The places of outstanding value to all humanity, from ancient cities to national
 
 [Terms of reuse for UNESCO World Heritage List][t-world-heritage]
 
-## Images, Audio and Video (5) {#cat-images-audio-and-video}
+## Images, Audio and Video (6) {#cat-images-audio-and-video}
 
 Photographs, diagrams, sound recordings and films in large cataloged collections, each item with an English record of what it shows or says; the detail varies, so read the record before you open the file.
 
@@ -868,7 +869,7 @@ Historical photographs shared by more than 100 libraries, archives and museums a
 
 Films from the Library of Congress's moving image collections, from the 1890s to the 1990s: newsreels, nonfiction and educational films, home movies and early cinema, each with a catalog record describing it.
 
-**Download:** Search or browse, open a film and choose a download, usually an MP4 file or a larger MOV file. Films still under copyright can only be watched.
+**Download:** Search for educational films, documentaries and newsreels; for a silent film, read the catalog description and the intertitles. Open a film and choose a download, usually an MP4 file or a larger MOV file. Films still under copyright can only be watched.
 
 **Reuse:** Choose the open items. Most films are believed to be in the public domain and can be downloaded; read each film's rights advisory, and skip any that is under copyright or offered only to stream.
 
@@ -880,7 +881,7 @@ Films from the Library of Congress's moving image collections, from the 1890s to
 
 NASA's photographs, videos and audio of space flight, the planets, the Earth and aeronautics, each with a title and a description of what it shows.
 
-**Download:** Search, open an item and download it in the size or format you want.
+**Download:** Search, open an item and download it in the size or format you want. For explanations, search for narrated videos and demonstrations; a video's record says when it has captions.
 
 **Reuse:** Choose the open items. NASA's own images, audio and video are generally not under copyright in the United States, but NASA's insignia and logos are protected, its media may not be used to suggest NASA endorses something, and some items come from others.
 
@@ -892,7 +893,7 @@ NASA's photographs, videos and audio of space flight, the planets, the Earth and
 
 Educational, industrial, advertising and amateur films of twentieth-century American life, work and landscape, collected by Rick Prelinger and kept at the Internet Archive.
 
-**Download:** Open a film and use Download Options for an MP4 file.
+**Download:** Start with the classroom and workplace training films; advertising films and home movies serve as historical evidence where their records explain them. Open a film and use Download Options for an MP4 file.
 
 **Reuse:** Choose the open items. Use films whose own records mark them public domain or give them a qualifying open license.
 
@@ -900,11 +901,23 @@ Educational, industrial, advertising and amateur films of twentieth-century Amer
 
 [Terms of reuse for Prelinger Archives][t-prelinger]
 
+### [VOA Learning English][s-voa-learning-english] {#ok-voa-learning-english}
+
+The Voice of America's lessons and stories in slower, simpler English, formerly Special English: courses for beginners and intermediate learners, American history, science, health and the news, each with audio or video and its text, so you can read while you listen.
+
+**Download:** Open a lesson and download its MP3 or video, with its text on the same page. Start with [Let's Learn English][x-voa-lets-learn], whose lessons pair short scenes with written dialogue and pronunciation practice; teachers' lesson plans download as PDFs.
+
+**Reuse:** Choose the open items. VOA's own Learning English texts, MP3s, photos and videos are in the public domain, with credit to learningenglish.voanews.com asked; skip stories, photos and video from news agencies such as AP, Reuters and AFP.
+
+**Size:** Thousands of lessons and stories with audio (estimate), among them 52 beginner and 30 intermediate lessons of Let's Learn English
+
+[Terms of reuse for VOA Learning English][t-voa-learning-english]
+
 ### [Wikimedia Commons][s-wikimedia-commons] {#ok-wikimedia-commons}
 
 The media library behind Wikipedia: photographs, diagrams, maps, scanned documents, sound recordings, spoken articles and videos, gathered for education. Each file has a description, and many have a short caption in plain words.
 
-**Download:** Open a file's page and choose Download, in the size you want.
+**Download:** Open a file's page and choose Download, in the size you want. For teaching, search for a narrated demonstration, an illustrated explanation or a spoken Wikipedia article; a file's description may be in English while its recording is in another language, so check both.
 
 **Reuse:** Give credit and share alike. Every file is in the public domain or under a free license, and this names the most the usual ones ask. To begin, choose files marked public domain, CC0, CC BY or CC BY-SA; other free licenses may ask for more steps. Each file's page shows its license and the credit to give.
 
@@ -1398,7 +1411,7 @@ These sources can help you find or read material, and many people ask about them
 
 ### Download or Catalog Limits {#not-open-access}
 
-- [Dryad][n-dryad]: A nonprofit repository of research data from every field, released under CC0, which asks nothing; but since 11 December 2026, downloading its files needs a login, though anyone can still search and browse it.
+- <span id="ok-dryad">[Dryad][n-dryad]</span>: A nonprofit repository of research data from every field, released under CC0, which asks nothing; but since 11 December 2026, downloading its files needs a login, though anyone can still search and browse it.
 
 ## Reusing What You Find {#reusing}
 
@@ -1511,6 +1524,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [UNESCO Open Access Repository](#ok-unesco) (Government Publications)
 - [UNESCO World Heritage List](#ok-world-heritage) (Historic Places)
 - [USGS Publications Warehouse](#ok-usgs) (Government Publications)
+- [VOA Learning English](#ok-voa-learning-english) (Images, Audio and Video)
 - [Wellcome Collection Images](#ok-wellcome) (Museum and Library Collections)
 - [Wikibooks](#ok-wikibooks) (Textbooks and Courses)
 - [Wikidata](#ok-wikidata) (Encyclopedias and Reference)
@@ -1590,7 +1604,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Wikivoyage](#ok-wikivoyage)
 - [Wiktionary](#ok-wiktionary)
 
-### Choose the open items (51) {#terms-choose}
+### Choose the open items (52) {#terms-choose}
 
 - [arXiv](#ok-arxiv)
 - [Auckland Museum Collections Online](#ok-auckland-museum)
@@ -1639,6 +1653,7 @@ Keep any other notices that come with what you reuse, and for government materia
 - [Trove](#ok-trove)
 - [UNESCO Open Access Repository](#ok-unesco)
 - [UNESCO World Heritage List](#ok-world-heritage)
+- [VOA Learning English](#ok-voa-learning-english)
 - [Wellcome Collection Images](#ok-wellcome)
 - [World Bank Data Catalog](#ok-world-bank-data)
 - [World Bank Open Knowledge Repository](#ok-world-bank)
@@ -1772,6 +1787,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [s-trove]: https://trove.nla.gov.au/
 [s-unesco]: https://unesdoc.unesco.org/
 [s-usgs]: https://pubs.usgs.gov/
+[s-voa-learning-english]: https://learningenglish.voanews.com/
 [s-wellcome]: https://wellcomecollection.org/search/images
 [s-wikibooks]: https://en.wikibooks.org/
 [s-wikidata]: https://www.wikidata.org/
@@ -1859,6 +1875,7 @@ Keep any other notices that come with what you reuse, and for government materia
 [t-trove]: https://trove.nla.gov.au/help/copyright/copyright-and-re-use
 [t-unesco]: https://en.unesco.org/open-access/
 [t-usgs]: https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted
+[t-voa-learning-english]: https://learningenglish.voanews.com/p/6861.html
 [t-wellcome]: https://docs.wellcomecollection.org/collections-information/lQ0fMyP8xr8hWWJiQkfl/enquiries/images-and-copyright/copyright-images
 [t-wikibooks]: https://en.wikibooks.org/wiki/Wikibooks:Copyrights
 [t-wikidata]: https://www.wikidata.org/wiki/Wikidata:Licensing
@@ -1877,11 +1894,14 @@ Keep any other notices that come with what you reuse, and for government materia
 [x-crs-help]: https://ask.loc.gov/law/faq/438559
 [x-factbook-2010]: https://www.gutenberg.org/ebooks/35830
 [x-genetics-data]: https://medlineplus.gov/about/developers/geneticsdatafilesapi/
+[x-genetics-xml]: https://medlineplus.gov/download/ghr-summaries.xml
 [x-geonames-dump]: https://download.geonames.org/export/dump/
 [x-kiwix]: https://get.kiwix.org/en/solutions/catalog/
+[x-loc-books-data]: https://data.labs.loc.gov/digitized-books/README.html
 [x-open-logic]: https://openlogicproject.org/download/
 [x-open-logic-license]: https://openlogicproject.org/olp-license/
 [x-pmc-license]: https://pmc.ncbi.nlm.nih.gov/tools/articles-by-license/
 [x-toolkit]: https://opentextbc.ca/accessibilitytoolkit/
+[x-voa-lets-learn]: https://learningenglish.voanews.com/p/5644.html
 [x-wikidata-dumps]: https://www.wikidata.org/wiki/Wikidata:Database_download
 [x-wikidata-query]: https://query.wikidata.org/
